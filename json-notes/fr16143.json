@@ -1592,6 +1592,804 @@
           ]
         }
       ]
+    },
+    {
+      "entryNumbers": [
+        42,
+        43
+      ],
+      "title": "Germigny to Henri III (17 juin 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-06-17",
+      "dateDisplay": "17 June 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "97r-100v",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Germigny returns to Mustafa Pasha, sends the capitulations via secretary Berthier, and reflects on the new Ottoman practice of recording negotiations in writing; reports tension among the pashas, delivers Henri's letter to the captain pasha, and plans to negotiate through Mustafa and the captain pasha following Semsi Pasha's death; the new Venetian bailo Paul Cantarini arrives; and Germigny works to counter Spanish influence over the Levant Company du Corail dispute. The deciphered continuation (entry 43) fills a cipher gap with Margliani's written account, given to the late Ahmet Pasha, of his verbal negotiations over the suspension of arms with Spain.",
+      "notes": [
+        {
+          "summary": "Germigny returned to Mustafa Pasha on 3 June, the captain pasha pled the king's cause to Mustafa, and Germigny sent the capitulations with all diligence via secretary Berthier, who will inform Henri of the negotiations in person; Germigny also reflects, on receiving Henri's letter of 25 March, on the new Ottoman practice of requiring negotiators to submit written records to the sultan, curbing the vast personal fortunes previous grand viziers (the late Mehmet Pasha, Rüstem Pasha) had amassed through such dealings.",
+          "fullText": "\"ordre du prince, et in[?] de celuy avec qui l'un avoir lors a negotier, lequel manquant entierment de memoire avoir commandement de ce seigneur de se faire dresser arz par escrit de tous a que l'on negotie avec luy pour les monstrer a sa haultesse, qui d'ailleurs a voulu par ce moyen estre informée au vray de tous  les affaires de son empire, retrancehant en ce la trop grand autorité que ses premiers vesirs avoient ce devant occuppé de temps de deffunct Mehment bassa.et pour obvier aulx grands concessions qu'ilz peuvent et sont accoustumméz faire s'estant les feu Mehmet enrichy [dusque?] a vingt deux millions d'or de facultéz plus; et Rostan bassa u pavanant luy de quatorze millions dont sas haultesse auroit receu plusieurs plainctes depuis leur [dres?]\" (97r)",
+          "pages": "97r",
+          "tags": [
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            },
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "Germigny reports dissension among the pashas, and delivers Henri III's letter to the captain pasha, who received it with singular contentment; after Semsi Pasha's death he plans to content himself with negotiating through Mustafa as premier vizier and the captain pasha by other means.",
+          "fullText": "\"les bassaz en dissensions entr'eux\" (97v) \"qui les a receux [?] avec singulier contentement, soffrant plus qu'oncques a vre treshumble service, dont il a donné cydevant si bonnes [voyes?], mesmes a voz principaulx affaires, et pres le bassa deffun du quel touttesfoys il estoit fou peu aymé, et ausi :\" (98r) \"J'auray a me contenter de negotier avec Mustafa Premier vizir <et led. Capp. Bassa sais autre voys, poiur estre les Mustafa dit quil [?] peult [desire?] pour le bien  et brandeur de vos mate et des deux empires.>\" (98v)",
+          "pages": "97v-98v",
+          "tags": [
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Semsi Pasha",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Paul Cantarini arrived as the new Venetian bailo; Germigny sent his secretary and household to honor him, and the bailo in turn conveyed the Signoria's charge to honor Germigny above other ministers as representative of a principal king.",
+          "fullText": "\"me dire qu'il avoir charge ample de ceste seigneurie de m'honorer respecter sur tous autres comme ministre d'un roy principal, et auquel ilz recognoissenet avoir tres [estroitte?] obligation.\" (98v)",
+          "pages": "98v",
+          "tags": [
+            {
+              "name": "Bailo of Venice",
+              "type": "person"
+            },
+            {
+              "name": "Venice",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Germigny works to counter Spanish designs and relays the captain pasha's letter responding to Henri III's request on behalf of Antonio Lencio and the old Levant Company du Corail in Barbary.",
+          "fullText": "\"pour response a celle quelle luy escrivi du viii octobre du en faveur de Antonio Lencio et l'ancienne compaignie du Corail en Barbarie, par laquelle il m'a fait entendre qu'il vous supplies treshumblement d'avoir  lais compaignie pour recommandée ddonne peu de peur au paravant il me requis de bouche de faire le mesme offices envers vre mate en son nom faveur ; disant d'avoir baillé aud. Lencio estant Roy d'Algers la Cala de massaraise; et que difficillement [?] que luy lais ancienne compaignie en pourroient jouir et tirer prorit. Surquoy sire, je vous ay bien voulu assurir que led Sr. Cappne  est particulierement tresaffectionné oud Lencio, et plus que je ne vous peux [exprimer?] ; [?] et pour familier aud [Ahira?]; Qui fait que sil plaist a vre mate [?] juge bon, de gratiffier en cela led. Bassa, il le tiendra a tressinguliers et particuliers faveur pour vous continuer treshumble service les offices qu'il a faitz pour le bien d'iceluy: se [reservant?] a voz desire de voz affaires par le [secre. Sust?] ou Il fera lors response a celle qu'il vous a plus luy escrire dud xxvme mars. Attendant quoy je tiendray a prier devotement dieu.\" (99r)",
+          "pages": "98v-99r",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Deciphered continuation filling the cipher gap noted after the report of dissension among the pashas: Margliani had given the late Ahmet Pasha a lengthy written account of what he had earlier negotiated verbally regarding the suspension of arms with Spain; the decipherment breaks off mid-page.",
+          "fullText": "\"<...sr Mariglian a baille par escript a deffunt Aymal bassa et treslongue et important aux tous ce qu'il avoit negotie de bouche avec luy peu au [paravant?] la susd. Suspenssion d'armes par plusieurs principles fois...\" (100r)",
+          "pages": "100r-100v",
+          "tags": [
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Habsburg-Ottoman peace",
+              "type": "tag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        44
+      ],
+      "title": "Germigny to Catherine de Medici (17 juin 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-06-17",
+      "dateDisplay": "17 June 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "101r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "Not yet reviewed; no sub-points recorded in the source notes.",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed; no sub-points recorded in the source notes.",
+          "fullText": null,
+          "pages": "101r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        45
+      ],
+      "title": "Germigny to Henri III (2 july 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-07-02",
+      "dateDisplay": "2 July 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "103r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "Not yet reviewed; no sub-points recorded in the source notes.",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed; no sub-points recorded in the source notes.",
+          "fullText": null,
+          "pages": "103r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        46
+      ],
+      "title": "Germigny to Catherine de Medici (2 july 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-07-02",
+      "dateDisplay": "2 July 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "105r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "Not yet reviewed; no sub-points recorded in the source notes.",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed; no sub-points recorded in the source notes.",
+          "fullText": null,
+          "pages": "105r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        47
+      ],
+      "title": "Germigny to Henri III (16 july 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-07-16",
+      "dateDisplay": "16 July 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "107r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny closes by affirming his wish to see the capitulations maintained, touching on the earliest germ of the idea of sending the capitulations to France ahead of the later question of an Ottoman ambassador in France.",
+      "notes": [
+        {
+          "summary": "Germigny expresses his desire to continue upholding the capitulations, and raises the early idea of sending the capitulations to France, a point that precedes the later question of an Ottoman ambassador being sent to France.",
+          "fullText": null,
+          "pages": "107r",
+          "tags": [
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        48,
+        49
+      ],
+      "title": "Germigny to Henri III (31 july 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-07-31",
+      "dateDisplay": "31 July 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "109r-111r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "Not yet reviewed; no sub-points recorded for either the original or the deciphered continuation.",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed; no sub-points recorded in the source notes for either the encoded original or its decipherment.",
+          "fullText": null,
+          "pages": "109r-111r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        50
+      ],
+      "title": "Germigny to Henri III (7 aug 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-08-07",
+      "dateDisplay": "7 August 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "112r-112v",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny recounts a night meeting arranged by Uluç Ali with the captain pasha and the Aga of the Janissaries at the captain pasha's divan, where the Aga assured him of good offices made with the sultan and hinted that Ibrahim is expected to become the next grand vizier.",
+      "notes": [
+        {
+          "summary": "Germigny met the captain pasha, who kept him waiting until night at his divan (residence) in order to bring him together with the Aga of the Janissaries, arranged by Uluç Ali; the Aga assured Germigny of good offices made with the sultan on his behalf, while indicating an expectation that Ibrahim will become the next grand vizier.",
+          "fullText": "\"faire aboucher avec le susd. Aga de janissaire\" (112v)",
+          "pages": "112r-112v",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Ibrahim",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        51
+      ],
+      "title": "Germigny to Henri III (15 avril 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-04-15",
+      "dateDisplay": "15 April 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "114r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "Not yet reviewed; no sub-points recorded in the source notes. Note: the date as written (15 April 1580) falls out of chronological sequence between the surrounding entries (7 Aug 1580 and 29 April 1581) despite its folio (114r) sitting physically between them -- worth a second look against the manuscript, since this may be a transcription slip for 1581 rather than 1580.",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed; no sub-points recorded in the source notes.",
+          "fullText": null,
+          "pages": "114r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        52
+      ],
+      "title": "Germigny to Henri III (29 april 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-04-29",
+      "dateDisplay": "29 April 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "116r-116v",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports on the league to restore the Prince of Wallachia to his position, matters concerning the Vizier of the Great Tartary, and the captain pasha's planned expedition to Barbary against Fez.",
+      "notes": [
+        {
+          "summary": "The league working to restore the Prince of Wallachia to his position; issues concerning the Vizier of the Great Tartary; and the captain pasha's planned departure for Barbary to carry out the enterprise against Fez.",
+          "fullText": null,
+          "pages": "116r-116v",
+          "tags": [
+            {
+              "name": "Wallachia",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        53
+      ],
+      "title": "Germigny to Catherine de Medici (29 april 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1581-04-29",
+      "dateDisplay": "29 April 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "118r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "Not yet fully reviewed; the source notes flag it as needing further work, touching on money, textiles, the Sultana queen mother, and the captain pasha.",
+      "notes": [
+        {
+          "summary": "Not yet fully summarized in the source notes; touches on matters of money, drapery/textiles, the Sultana queen mother, and the captain pasha.",
+          "fullText": null,
+          "pages": "118r",
+          "tags": [
+            {
+              "name": "Sultana",
+              "type": "tag"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        54
+      ],
+      "title": "Prince du Vallachie au Roi (13 may 1581, Pera)",
+      "authors": [
+        "Prince of Wallachia"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-05-13",
+      "dateDisplay": "13 May 1581",
+      "fromLocation": "Wallachia",
+      "fromLocationInferred": true,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": null,
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "Not yet reviewed; the source notes record no content and no folio citation for this entry. The header cites 'Pera' as place, which is very likely where this copy was filed among Germigny's own dispatches rather than the Prince of Wallachia's actual writing location -- worth checking against the manuscript when this letter is read.",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed; no sub-points or folio citation recorded in the source notes.",
+          "fullText": null,
+          "pages": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        55
+      ],
+      "title": "Prince du Vallachie a la Reyne (13 may 1581, Pera)",
+      "authors": [
+        "Prince of Wallachia"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1581-05-13",
+      "dateDisplay": "13 May 1581",
+      "fromLocation": "Wallachia",
+      "fromLocationInferred": true,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": null,
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "Not yet reviewed; the source notes record no content and no folio citation for this entry (companion piece to entry 54, same caveat about 'Pera' applies).",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed; no sub-points or folio citation recorded in the source notes.",
+          "fullText": null,
+          "pages": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        56
+      ],
+      "title": "Germigny to Henri III (10 juin 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-06-10",
+      "dateDisplay": "10 June 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "125r-126r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Germigny reports the dispatch of Ottoman envoys, led by Assan Aga, inviting Henri III and other Christian princes to Prince Mehmed's circumcision, with Germigny's own dragoman Gabriel de Bourgoigne assigned to accompany them; relays continuing Ottoman military and diplomatic developments including the Persian peace status and renewal of the capitulations; reports the English merchant's pursuit of old capitulations amid piracy complaints; and notes hope for the Prince of Wallachia's restitution alongside news of the captain of the sea's arrest.",
+      "notes": [
+        {
+          "summary": "Dispatches were sent from Constantinople to Henri III, the Emperor, Venice, and Poland inviting them to Prince Mehmed's circumcision; the envoy party is led by Assan Aga, premier of the sultan's Cesimgir (gentlemen of the chamber), traveling first to Venice; Germigny assigns his own dragoman Gabriel de Bourgoigne, raised as a page in the household of Madame de Chastellerault, to accompany them, and discusses the question of an appropriate gift.",
+          "fullText": "\"Je luy ay remonstre la longuement, difficulté, et tresgrands dangers d'iceluy  tant par terre et mer d'icy a Venize, que dela en France, pour du moings l'arrester jusquece apres avoir advis de Vre Maté suivant à que Je luy en ay [escus?] par la dernier dépesche du xxiiii du mois passé.\" (125r) \"N'en pouvant escrire chose plus particuliers a vre maté que ce qui fait fair en semble occasion par les Venitiens du temps du feu Sultan Soliman, dont j'ay adverty vre maté par mad. Dernier dépesche, on le feu roy Francois vre Ayeul de [125v] treshereuse memoire ny fai invité pour n'estre encores lors l'amitié contraire a conclu entre ces deux estats, si bien il y avoir jà eu quelques lettres escrittes de part d'autre.\" (125r-125v)",
+          "pages": "125r-125v",
+          "tags": [
+            {
+              "name": "Venice",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "The Ottoman army marched to join the forces of the brother of the King of Fez, who promised tribute to the Porte in return; the Persian war continues, though by the latest report Persia has surrendered the fortresses of Kars and Tiflis while refusing to give up the province of Shirvan; and the ancient capitulations, long kept from renewal amid the recent councils, are now to be renewed.",
+          "fullText": "\"Les Cappitulations anciens de vre majesté onte esté diligemment cachés tous ces divans passez, parmy les [regics?] de ceste porte ...\" (125v)",
+          "pages": "125v",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "The English merchant resident at the Porte, armed with fresh letters from Elizabeth I, presses for the execution of capitulations he had obtained under the late Ahmet Pasha but has been unable to enforce, amid complaints of piracy by the English ship Barke Rowe; Tsiaoua Pasha promised Germigny he would impede the English request.",
+          "fullText": "\"le marchant angloys residant en ce lieu ayant eu nouvelles lres de la Royne d'Angleterre et porté par ces gens po[ur] les raisons [?] en lad derniere dépesche, poursuit instamment l'effect de certaines Cappitulations qu'il obtint du temps de feu Agmat bassa qu'il n'a peu encores faire executer pour les oppositions qui luy ont esté faittes, se lassant aouyr qu'il attend au premier q[ue?] ung Baile; lequel ou il viendroit vre maté s'il luy plaist me fer entendre son intten[ti]on sur ce, si en cas qu'il ne fist\" (125v)",
+          "pages": "125v-126r",
+          "tags": [
+            {
+              "name": "England",
+              "type": "location"
+            },
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "Germigny remains hopeful for the restitution of the Prince of Wallachia, on the strength of the pasha's assurances; and reports the arrest of the captain of the sea (Uluç Ali), believing he has no small number of enemies at court.",
+          "fullText": "\"attendu succes de sa restitution aydant Dieu, pour le bon espoir que led. Bassa nous en donné.\" (126r)",
+          "pages": "126r",
+          "tags": [
+            {
+              "name": "Wallachia",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        57
+      ],
+      "title": "Germigny to Henri III (22 juin 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-06-22",
+      "dateDisplay": "22 June 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "127r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Assan Aga, the premier envoy sent to invite Henri III to the circumcision, is ordered to leave; Germigny assigns him the dragoman Gabriel de Bourgoigne, and relays Sinan's plea that Henri honor the envoy generously, noting no French embassy of such rank has been received before.",
+      "notes": [
+        {
+          "summary": "Assan Aga departs as premier envoy for the circumcision invitation; Germigny provides the dragoman Gabriel de Bourgoigne (raised in the household of the Duchess of Châtellerault, fluent in Turkish, Greek, Italian and French) to accompany him, describing the Cesimgir's rank, large retinue, and favor with the Sultana queen mother; Sinan humbly urges Henri III to honor the envoy generously, noting that no French embassy of such quality has previously been received.",
+          "fullText": "\"Je luy ay baillé a la requisition instant de Tsiaous bassa un de voz Droguemans Gabriel de Bourgoigne, nourry paige a la maison de Madame la duchesse de Castelheuraulx, parlant Turcq, Grec volgaire, Italien , Francois, pour l'accompaigne conduire seurement , comme je suis certain qu'il fait la part ou vre majesté commandes, pour la fidelité qu'il a de long temps au [schau?] d'icelle. Le Cesimgir accompaigné de grands moyens opulens le premier plus ancien de plus honnorez de ceulx de sa qualité en cese porte, et qui a [servi?] trois [Compreurs?] en comme tel [meuv?] avec soy douze personnes, oultre la coustume de ces gens (ou celuy de Venize m'en a que trois ou quatres) en mesmes en vouloir meux beaucoup d'avantaige si on ne luy [?] reputé la longue difficulté de chemine. Il est oultre a favorisé de la Sultane Royne mere.\" (127r) \"Sinan supplier treshumblement vre majesté de juger combien les honneurs qui seroit faits a Cesimgir en vre court, pour la relation qu'il en pourra fait et de la grandeur de vre Royaume (ainsi qu'il du avoir charge) [redondant?] au [loz?] reputation tresgrand de vre nom pardeca. Attendu mesme qu;il ne s'est oncques vu en france ambassades de ce seigneur de telle qualité ny pour assez estimé si honnorable\" (127r)",
+          "pages": "127r",
+          "tags": [
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Sultana",
+              "type": "tag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        58
+      ],
+      "title": "Germigny to Henri III (24 juin 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-06-24",
+      "dateDisplay": "24 June 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "129r-130r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Via Tsiaoua Pasha, Germigny is assured of the sultan's intent to honor Henri III and confirm the restitution of the Prince of Wallachia; the sultan sends the original confirmed capitulations and supports the Levant Company du Corail's position at Cap Negro; a second envoy, Aly Mustafa Aga, is dispatched with a separate letter, over Germigny's private reservations; and news arrives via Tripoli of Sinan Pasha's one-year suspension of arms with Persia.",
+      "notes": [
+        {
+          "summary": "The day after Cesimgir's departure, Tsiaoua Pasha summoned Germigny to convey the sultan's wish to honor Henri III above other princes and confirm the promise of the Prince of Wallachia's restitution once certain matters are settled; an encoded passage concerns Salih Chelebi's new appointment, secured on French recommendation.",
+          "fullText": "\"Tsiaoua bassa m'ayant mande prier de l'aller trouver, me fist entendre amplement que ces seigneur pour certain considerations disant honnorer vre majesté sur tous autre princes, et pour confirmer davantaige l'ancienne et parfaitte amitie d'icelle avec sa haultesse, auroit voulu faire response a vre dernier letter porté par le secretaire Berthier, pour vous rendre de tant plus certain de tous les pointz d'icelle mesmement de sa promesse sur la restitution de monsieur le prince de Vallacquie.\" (129r)",
+          "pages": "129r",
+          "tags": [
+            {
+              "name": "Wallachia",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "The sultan also charges the envoy with carrying the original of the newly confirmed capitulations; an encoded passage instructs that the captain pasha be informed, on the way to Barbary, of any assistance the king may wish him to render, and touches on securing the new Levant Company du Corail's position at Cap Negro.",
+          "fullText": "\"Il lequel fais haultesse veult aussi cahrger de vous porter l'original de Cappitulations qu'elle a é estre confirmée et [acceure?] de certains articles, faisant grandment au bien advantage de l'honneur , reputation, et service de vre mate\" (129r) \"Si pour mettre voz subjets de la nouvelle compagnis dur Corail avec le vras route de Capp.ne bassa, en possession de lieux de Cap negro ..\" (129r)",
+          "pages": "129r",
+          "tags": [
+            {
+              "name": "capitulations",
+              "type": "tag"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "A second envoy, Aly Mustafa Aga, is dispatched with a separate royal letter to catch up with Cesimgir's party; Germigny privately would have preferred a single envoy, to avoid arousing the jealousy of other Christian princes, but could not persuade the pasha to change the sultan's decision.",
+          "fullText": "\"Dont du tout ses sr Bassa m'a assuré que sa haultesse vous escri particulierement par sa lettre laquelle il luy a envoye viii jour.. L'ayant chargé il dépescher tost les Aly mustafa Aga, a ce qu'il puisse atteindre le Cesimgir cy l'issue pour aller ensemblement sequel touttefois\" (129r-129v) \"que touttesfois il eust semble plus a propos, pour ne donner jalousie aux princes de la Chrestienté et pour autre particulier repect, d'un depescher ung seul revoquant l'un ou l'uatre des deux (in quoy j'ay fait grand instance, et ne m'a esté touttesfois possible de persuade led. Bassa a faire changer cest ordre, disant ce seigneur luy avoir fair resolument entendu, qu'il veux honorer vre majesté.\" (129v)",
+          "pages": "129r-129v",
+          "tags": []
+        },
+        {
+          "summary": "Germigny weighs whether the envoys should travel to France via Italy or the Grisons; news reaches him via Tripoli that Sinan Pasha has concluded a one-year suspension of arms with the Persians, timed to allow a grander celebration of the circumcision.",
+          "fullText": "\"Par lettre de Tripoly du [sori?] du XV du mois passé, il y a advis que Sinana bassa a traitté et conclu  une suspension d'armee avec le Persien pour cest anée. Durant laqulle l'on veulu espoir que la pais xe pourra moyenner de fair plus pour rendre la solemnité de ceste circoncision celebre et accompaignie de toutes sortes de joye et contentement.\" (130r)",
+          "pages": "130r",
+          "tags": [
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        59
+      ],
+      "title": "Grand Seigneur (Murad III) to Henri III (1 juin 1581)",
+      "authors": [
+        "Murad III"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-06-01",
+      "dateDisplay": "1 June 1581",
+      "fromLocation": "Constantinople",
+      "fromLocationInferred": true,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "131r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "A translated (Italian) copy of a letter from the sultan to Henri III, carried by Cesimgir Aga; no content recorded in the source notes yet.",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed; noted only as an Italian translation of a letter from the Grand Seigneur to Henri III, carried by Cesimgir Aga.",
+          "fullText": null,
+          "pages": "131r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        60
+      ],
+      "title": "Germigny to Henri III (20 july 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-07-20",
+      "dateDisplay": "20 July 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "132r-132v",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [
+        "[discusses the girls in Catherine's retinue]"
+      ],
+      "summary": "Aly Mustafa Aga departs for France carrying the sultan's response and the newly confirmed original capitulations; discusses Capitulations Article XII on converts between the faiths in connection with the circumcision invitation; and notes the significance of Aly Mustafa Aga as the first Ottoman envoy dispatched with the formal title of Ambassador for affairs of state.",
+      "notes": [
+        {
+          "summary": "Aly Mustafa Aga is sent to France carrying the sultan's response to Henri's last letters (sent via secretary Berthier) along with the original of the newly confirmed capitulations; his commission is judged by the sultan to be important to the ancient common friendship between the two crowns.",
+          "fullText": "\"sa commission, que ces seigneur juge Importante au bien de vre anciens commune amitié, ou je ne m'eslargiray davantaige Sire, pour estre les lettres de sa haultesse et creances [diu?] Aly aga si amples en a subject a ce que m'a dit [secretere] plussiers fois Tsiaoua bassa, que vre majesté avai occasion de demeure grandement satisfaitte de l'entiere reciproque affection de ce seigneur en son endroic.\" (132r)",
+          "pages": "132r",
+          "tags": [
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "In connection with the invitation to send someone to the circumcision, discusses Article XII of the capitulations: the Ottomans hold it does not permit returning French subjects who have turned Turk to the French ambassador's custody, only leaving them free, with the same understood to apply reciprocally to Ottoman subjects who have turned Christian.",
+          "fullText": "\"pour se depescher d'elle qu'aultrement ou neanmoigns ya respons [tresportment?] par le xii article des Cappitulations, ces gens trouva ne la estre loisible par icelle de remettre ca mains de voz Ambassadeurs les francois qui se sont faictz turqs, Ainsi seullement les laisser libra; Ce que au reciproque doit estre des Turcz faictz Chrestiens.\" (132r)",
+          "pages": "132r",
+          "tags": [
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "Germigny notes that Aly Mustafa Aga is the first envoy the sultan has ever dispatched with the formal title of Ambassador for affairs of state, chosen because he is already privy to all of Henri's affairs at the Porte, which the sultan does not wish to share with many people, and as a further honor to Henri.",
+          "fullText": "\"Je ne veulx oublier Sire, celluy y estre le premier despesche par sa haultesse avec tiltre d'Ambassadeur pour affaires d'estat.\" (132v) \"Lequel sa haultesse a tant plus voulu vous despescher pour l'assurance qu'ee a qu'aurez assez plus de confiance a luy, Scaichant quil est [participant?] de tous voz affaires pardeca, lesquelz sa haultese ne veult communiquer a tant de gens et pour honneur davantaige vre majesté,\" (132v)",
+          "pages": "132v",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        61
+      ],
+      "title": "Germigny a la Reyne (20 juillet 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1581-07-20",
+      "dateDisplay": "20 July 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "134r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports the dispatch of the second envoy, Aly Mustafa Aga, judged very important by the sultan for maintaining the ancient friendship, alongside the renewal of several notable articles of the capitulations serving both crowns.",
+      "notes": [
+        {
+          "summary": "The dispatch of the second envoy, Aly Aga, is judged very important by the sultan for the maintenance of the ancient friendship between the two states, alongside the renewal of several notable articles of the capitulations serving both crowns, a matter never broken nor entangled in any other negotiation here.",
+          "fullText": "\"judges tresimportante par ce seigneur pour le bien et entreenement de l'ancien amytie entre ces deux estats\" (134r) \"A quoy adjoustant le renouvellement des Capp.ons arrierurs[?] de plusieurs articles tressignales et faisant grandement au service de voz matez mentionnes en la pr[?] despesche au roy, et mon onques romprins, ny entres en aultres traict faict pardeca.\" (134r)",
+          "pages": "134r",
+          "tags": [
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

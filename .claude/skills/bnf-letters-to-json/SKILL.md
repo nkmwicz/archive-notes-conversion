@@ -14,6 +14,52 @@ Neo4j node/relationship schema this JSON must map onto, and the note-taking
 conventions (`[?]`, `<encoded>`, `[not read]`, `*****`, folio citations) used
 in the source `.md` files.
 
+## Pipeline: scripts bracket the model step
+
+The mechanical parts of this skill (batch bookkeeping, JSON merging,
+schema validation, the progress report) are plain text processing with no
+historical judgment involved, so they run as scripts rather than burning
+model reasoning on them. Only Steps 2–5 — reading the outline entries and
+writing the actual Letter/Note content — are the model's job.
+
+1. **`python3 .claude/skills/bnf-letters-to-json/scripts/resume.py
+   [shelfmark] [--batch-size N]`** — Step 1. Computes the resume point,
+   slices the next batch's raw outline text out of the `.md`, and gives
+   each entry a rough `classificationHint` (`letter` / `merge_candidate` /
+   `annotation_candidate`). Prints a "work packet" JSON to stdout — redirect
+   it to a scratch file and read that. The hints are just a heads-up, not a
+   verdict: still apply Steps 2–3 yourself by actually reading each
+   `rawBlock`, since header text is often too irregular for a regex to
+   classify correctly on its own.
+2. Do Steps 2–5 below against the packet's entries as before, building the
+   Letter objects.
+3. Write a **batch contract** JSON (shape below) with the Letter objects
+   you built, and run **`python3
+   .claude/skills/bnf-letters-to-json/scripts/merge.py <contract.json>`** —
+   this covers Step 6 (merge/write/validate) and Step 7 (progress report).
+   If validation fails, it prints errors to stderr and writes nothing —
+   fix the contract and rerun rather than hand-editing the JSON file.
+
+Batch contract shape:
+
+```json
+{
+  "shelfmark": "fr16143",
+  "batchEntries": [22, 23, "... every outline entry number in this run's batch, from the packet"],
+  "newLetters": [ "... Letter objects (Step 4 shape) for entryNumbers not yet in the file ..." ],
+  "updatedLetters": [ "... Letter objects replacing an existing letter, matched by any shared entryNumber (a Step 3 merge whose continuation landed in a later batch than its target) ..." ],
+  "skippedAnnotations": [ {"entryNumber": 1, "text": "..."} ]
+}
+```
+
+`merge.py` matches `updatedLetters` entries to existing letters by
+**intersecting `entryNumbers`**, not by array position — the updated
+object must include the full merged `entryNumbers` (old + new). It also
+lints `fullText` for un-normalized `NNa`/`NNb` folio citations left over
+from copy-pasted source text (a warning, not a hard failure) and hard-fails
+on non-`r`/`v` `pages` fields, missing required fields, or an invalid
+`status`/tag `type`.
+
 ## Inputs and defaults
 
 - Source: `bnf-notes/<shelfmark>.md` (default `fr16143.md` unless the user
@@ -25,22 +71,14 @@ in the source `.md` files.
 
 ## Step 1 — Find where to resume
 
-Top-level outline entries are single-tab-indented, numbered lines
-(`\t2. Jacques de Germigny...`). Lettered sub-points are double-tab-indented
-(`\t\ta. ...`).
-
-1. Count all top-level numbered entries in the source `.md` (this is the
-   total).
-2. If `json-notes/<shelfmark>.json` exists, collect every `entryNumbers`
-   value across all `letters[]` and take the max. Resume at the next
-   outline entry after that. If the file doesn't exist yet, resume at
-   entry 1.
-3. Process outline entries starting there, up to the batch size (default
-   20), **counting every top-level entry** you pass through — including
-   ones you merge into a previous letter (Step 3) or skip as non-letters
-   (Step 2b) — toward that count. Don't stop mid-merge: if entry 20 of the
-   batch is a cipher/duplicate continuation (Step 3) of entry 19, include
-   it before stopping.
+Run `resume.py` (see **Pipeline** above). It counts all top-level numbered
+entries in the source `.md` (single-tab-indented, e.g. `\t2. Jacques de
+Germigny...`; lettered sub-points are double-tab-indented, `\t\ta. ...`),
+finds the max `entryNumbers` already present in `json-notes/<shelfmark>.json`
+(or starts at entry 1 if the file doesn't exist yet), and returns the next
+batch's entries — already extended past the batch size if the entry right
+after the cutoff is a merge continuation of the last entry in the batch, so
+you never need to worry about stopping mid-merge (Step 3) yourself.
 
 ## Step 2 — Classify each entry
 
@@ -226,34 +264,23 @@ same letter).
 
 ## Step 6 — Write output
 
-- `json-notes/<shelfmark>.json` top level:
-  ```json
-  {
-    "source": {
-      "shelfmark": "FR 16143",
-      "fonds": "Fonds français",
-      "archive": "Bibliothèque nationale de France",
-      "sourceFile": "bnf-notes/fr16143.md"
-    },
-    "letters": [ ... ]
-  }
-  ```
-  The `source` block is written once and is identical for every letter in
-  the file — don't repeat it per letter.
-- If the file already exists, only add new letter objects and update the
-  specific ones affected by a Step 3 merge across a batch boundary. Leave
-  every other existing letter object untouched (don't reformat/reorder
-  the whole file).
-- Validate the file is well-formed JSON before finishing.
+Assemble the Letter objects you built into the batch contract shape (see
+**Pipeline** above) and run `merge.py <contract.json>`. It handles:
+
+- Creating `json-notes/<shelfmark>.json` with the `source` block on first
+  run (written once, identical for every letter — never repeated per
+  letter) if the file doesn't exist yet.
+- Appending `newLetters` and splicing `updatedLetters` into the existing
+  `letters[]` in place (matched by shared `entryNumbers`), leaving every
+  other existing letter object untouched.
+- Validating the result is well-formed and schema-conformant before
+  writing anything — a failed validation writes nothing, so fix the
+  contract and rerun.
 
 ## Step 7 — Report progress
 
-End every run with a short report, not a wall of prose:
-
-- Outline entries processed this run (range or list) and how many that is
-  out of the batch size.
-- How many Letter objects were created vs. updated (merges).
-- Any entries skipped as non-letter annotations (Step 2b).
-- Any entries flagged `"unread"` or `"partial"`.
-- Remaining unconverted entries: count and range, e.g. "62 of 130 entries
-  converted; 68 remain (entries 63–130)."
+`merge.py` prints this for you from the contract — outline entries
+processed this run, Letter objects created vs. updated, skipped
+annotations, entries flagged `"unread"`/`"partial"`, and the remaining
+count (e.g. "62 of 130 entries converted; 68 remain (entries 63–130)").
+Relay its output to the user rather than re-deriving it.
