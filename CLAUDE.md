@@ -43,7 +43,7 @@ stays internally consistent:
 
 ## Directory of notes-json/*.json
 
-This is the location of the structured JSON files that are being generated from the notes in `bnf-notes/`. Each JSON file corresponds to a manuscript and contains structured data extracted from the notes.
+This is the location of the structured JSON files that are being generated from the notes in `bnf-notes/`. Each JSON file corresponds to a manuscript and contains structured data extracted from the notes. This is used to facilitate the transition from unstructured notes to a Neo4j graph database. A python script in the root directory is used to write the JSON files into the Neo4j database.
 
 ## Neo4j Database Structure.
 
