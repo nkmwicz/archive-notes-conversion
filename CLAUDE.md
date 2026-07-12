@@ -41,9 +41,13 @@ stays internally consistent:
   still unread/undeciphered so future passes know where to pick up.
 - Asterisks (`*****`) before an entry flag it as especially significant.
 
-## Directory of notes-json/*.json
+## Directory of json-notes/*.json
 
 This is the location of the structured JSON files that are being generated from the notes in `bnf-notes/`. Each JSON file corresponds to a manuscript and contains structured data extracted from the notes. This is used to facilitate the transition from unstructured notes to a Neo4j graph database. A python script in the root directory is used to write the JSON files into the Neo4j database.
+
+Conversion from `bnf-notes/<shelfmark>.md` to `json-notes/<shelfmark>.json` is done in
+batches via the `bnf-letters-to-json` skill (`.claude/skills/bnf-letters-to-json/SKILL.md`),
+which documents the JSON schema (Letter/Note/tags) in detail.
 
 ## Neo4j Database Structure.
 

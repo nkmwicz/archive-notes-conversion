@@ -1,0 +1,1597 @@
+{
+  "source": {
+    "shelfmark": "FR 16143",
+    "fonds": "Fonds français",
+    "archive": "Bibliothèque nationale de France",
+    "sourceFile": "bnf-notes/fr16143.md"
+  },
+  "letters": [
+    {
+      "entryNumbers": [
+        2,
+        3
+      ],
+      "title": "Jacques de Germigny to Henri III (8 dec 1579, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1579-12-08",
+      "dateDisplay": "8 December 1579",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "2r-6r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports on his audience with the grand vizier Ahmet Pasha, his cultivation of Semsi Pasha as a favorable channel at the Porte, and relays several matters raised by client rulers and envoys (the Duke of Naxos, the Voivode of Bogdania, the Prince of Wallachia) along with Mehmet Pasha's mission to France with the Capitulations and news of the Duc d'Alençon's return from England.",
+      "notes": [
+        {
+          "summary": "Germigny's audiences with Ahmet Pasha and his ongoing cultivation of Semsi Pasha, uncle of the sultan, as a sympathetic channel at the Porte; Semsi Pasha is reported as well disposed toward France, and Mehmet Pasha shows jealousy over Germigny's dealings with others.",
+          "fullText": "\"En somme sire j'y esté [scay] contrement et de prendre par ailleurs pour la bien du service du vre mate en ceste porte, pour le peu d'espoir qui reste de negoir avec fruict aux audiences d'autre Bassa Qui fait que m'estant confirmé assuré de la bonne relation qui j'ay avec plusieurs edroits de Semisi Bassa duquel j'ay cy devant escrit a vre mate parent grand oncle de ce seigneur et qui son oreille, vieillard, esprouvé aux affaires de longue main, ayant ja gouberns heurauxment trois empereurs, sans que toutesfois il ait oncques voulu accepter charge de Bassa de la Porte, et qui mesmes a refusé nouvellement celle de premier Vizir.\" (2v) [praise of Semsi Pasha.]",
+          "pages": "2r-4r",
+          "tags": [
+            {
+              "name": "Ahmet Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Semsi Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Mehmet Pasha",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "News and requests relayed to the crown via the Porte: the Duke of Naxos's outstanding response to the king, appeals for support from the Ambassador of the Voivode of Bogdania and the Prince of Wallachia, Mehmet Pasha's departure for France bearing the Capitulations and matters of slave liberation, receipt of the king's letters of 27 August and 9 September, and news of the Duc d'Alençon's return from England.",
+          "fullText": null,
+          "pages": "2r-4r",
+          "tags": [
+            {
+              "name": "Duke of Naxos",
+              "type": "person"
+            },
+            {
+              "name": "Voivode of Bogdania",
+              "type": "person"
+            },
+            {
+              "name": "Wallachia",
+              "type": "location"
+            },
+            {
+              "name": "Mehmet Pasha",
+              "type": "person"
+            },
+            {
+              "name": "capitulations",
+              "type": "tag"
+            },
+            {
+              "name": "Duc d'Alençon",
+              "type": "person"
+            },
+            {
+              "name": "England",
+              "type": "location"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        4
+      ],
+      "title": "Jacques de Germigny to Catherine de Medici (8 dec 1579, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1579-12-08",
+      "dateDisplay": "8 December 1579",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "8r-8v",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports to Catherine de Medici largely repeating what he wrote to the king: his negotiations with Ahmet Pasha and Semsi Pasha, his inability to respond fully to one of the king's letters for lack of audience, the matter of appointing a new prince in Wallachia and the Patriarch of Constantinople, and the prudence of the Sultana.",
+      "notes": [
+        {
+          "summary": "Germigny's negotiations with Ahmet Pasha and Semsi Pasha; unable to fully answer one of the king's letters for lack of audience; the appointment of a new prince in Wallachia and of the Patriarch of Constantinople; and the prudence shown by the Sultana. The letter largely repeats what he wrote to the king the same day.",
+          "fullText": null,
+          "pages": "8r-8v",
+          "tags": [
+            {
+              "name": "Ahmet Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Semsi Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Wallachia",
+              "type": "location"
+            },
+            {
+              "name": "Patriarch of Constantinople",
+              "type": "person"
+            },
+            {
+              "name": "Sultana",
+              "type": "tag"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        5
+      ],
+      "title": "Germigny to Henri III (24 dec 1579, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1579-12-24",
+      "dateDisplay": "24 December 1579",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "10r-10v",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [
+        "[encoded]",
+        "[return to this letter]"
+      ],
+      "summary": "Germigny presses Ahmet Pasha on the possibility of Ottoman support against Spain, continues cultivating Semsi Pasha and Uluç Ali (giving the latter a clock as a gift), and reports on the state of the Ottoman-Persian war, including friction between the two rival camps and the recall of Mustafa Pasha.",
+      "notes": [
+        {
+          "summary": "Germigny's pressing of Ahmet Pasha for assurances of support against Spain, and his continued cultivation of Semsi Pasha and Uluç Ali (captain-general of the fleet), including the gift of an ornate clock to Uluç Ali, who is described as particularly invested in the question of war or peace with Spain given his naval command.",
+          "fullText": "\"Je trouver le premier bassa de la xme du [p?]. Ce non et luy remonstrance au long l'intreprise sur font arabie l'importance et consequences dicelle et les desseigns dagrandissence du roy Despagne comme j'avois enstruit plussiers fois paravant...\" (10r) [encoded] about the spanish army and Ottomans; \"je continue a viisiter Semisi Bassa, dont j'ay [?] a vre mate par masusd. Depesche… Comme semblement a Olluchali Cappme de la mer qui a receu un beau grand horloge du pix de Cinquans ducatz plus (que je luy ay [prit?] de vre pars) avec singuliere demonstration de devotion a vre service comme il vous fera au premier jour entendre par ses lettres.\" (10r-10v)",
+          "pages": "10r-10v",
+          "tags": [
+            {
+              "name": "Ahmet Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Semsi Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "Report on the Ottoman-Persian war: the two rival Ottoman camps grow wary of one another following Persian gains, desertions among Mustafa Pasha's Spahis in the cold, and Mustafa Pasha's recall from the front.",
+          "fullText": "\"Sinon que les deux Camps de ces seigneur [?] [?] tous si eslonner l'un et l'aultre a l'occasion des grands [baissemains?] de gats de pais qu'iceluy persien a faitz. q'ilz ne promisent faire aucune faction.\" (10v)",
+          "pages": "10v",
+          "tags": [
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Spahis",
+              "type": "tag"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        6
+      ],
+      "title": "Germigny to Catherine de Medici (24 dec 1579, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1579-12-24",
+      "dateDisplay": "24 December 1579",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "12r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Court and military appointments at the Porte: Sinan Pasha assigned as second vizier and dispatched to command the army against Persia; Mustafa Pasha recalled for the soldiers' discontent; the Beglerbeg of Greece married into the sultan's family and made vizier; the Aga of the Janissaries given the Beglerbeylik of Greece, reportedly through the Sultana's influence; and the arrival of the Holy Roman Empire's tribute present.",
+      "notes": [
+        {
+          "summary": "Sinan Pasha named second vizier and sent to command the army against Persia; Mustafa Pasha recalled due to the soldiers' discontent; the Beglerbeg of Greece, married to the sultan's sister, made vizier while the Aga of the Janissaries received the Beglerbeylik of Greece — arranged, Germigny notes, through the Sultana's influence. The Holy Roman Empire's tribute present arrived the previous day.",
+          "fullText": "\"l'inesperience de Aymar bassa premier Vizir, auquel poure ceste occasion ce seigneur avoir baillé sinan bassa second vizir puour compaignon et assitant. Le Sinan est depesché pour aller commander l'armee contre le Persiens et Mustafa Bassa rapellé pour le mescontentement que tous les soldats ont de luy.\" (12r)",
+          "pages": "12r",
+          "tags": [
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Ahmet Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Sultana",
+              "type": "tag"
+            },
+            {
+              "name": "Holy Roman Empire",
+              "type": "tag"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        7,
+        8
+      ],
+      "title": "Germigny to Henri III (9 Jan 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-01-09",
+      "dateDisplay": "9 January 1580",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "14r-16v",
+      "significant": true,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny presses the grand vizier for a decision on peace or war with Spain, securing only general assurances; notes Ottoman fear of facing two powerful enemies at once, and Uluç Ali (captain-general of the fleet) reaffirms his favorable disposition toward French interests. Germigny also has to defend the reputation of the king's affairs at the Porte.",
+      "notes": [
+        {
+          "summary": "Germigny's audience seeking the Porte's decision on peace or war with Spain: the Spanish king's minister has authority to treat until a settlement, and only \"general promises\" are secured; the Ottomans fear having two powerful enemies on both sides at once. Uluç Ali, captain-general of the fleet, reaffirms to Germigny his favorable disposition toward French service, and Germigny has to defend the reputation of the king's affairs.",
+          "fullText": "\"Aly Bassa Capne Gral du mer au quel j'avoys communique amplement de cest affaire pour lavoir trouve tres affectionne a vre service comme jay escrit a vre mate.\" (16r-16v)",
+          "pages": "14r-16v",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "tag"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        9
+      ],
+      "title": "Germigny to Henri III (10 jan 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-01-10",
+      "dateDisplay": "10 January 1580",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "18r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Presents arrived from Ragusa ahead of Mariglian's mission, and the Spanish fleet that left Naples on 15 October turned back due to bad weather.",
+      "notes": [
+        {
+          "summary": "Presents arrived from Ragusa preceding Mariglian's mission to the Porte, and the Spanish fleet that departed Naples on 15 October was forced back by bad weather.",
+          "fullText": null,
+          "pages": "18r",
+          "tags": [
+            {
+              "name": "Ragusa",
+              "type": "location"
+            },
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "tag"
+            },
+            {
+              "name": "Naples",
+              "type": "location"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        10
+      ],
+      "title": "Germigny to Henri III (26 jan 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-01-26",
+      "dateDisplay": "26 January 1580",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "20r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [
+        "[completely encrypted]"
+      ],
+      "summary": "Not yet deciphered.",
+      "notes": [
+        {
+          "summary": "Content not yet deciphered.",
+          "fullText": null,
+          "pages": "20r",
+          "tags": []
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        11
+      ],
+      "title": "Germigny to Catherine de Medici (26 jan 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-01-26",
+      "dateDisplay": "26 January 1580",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "26r-26v",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Explains the length of his encoded letter to the king as reflecting the volume of negotiations over the Spanish affair, hopes for pacification within France's own provinces, and identifies Semsi Pasha and Uluç Ali as France's committed allies at the Porte; also notes the necessity of renewing the Capitulations for merchant trade and describes the Holy Roman Empire ambassador's tribute ceremony.",
+      "notes": [
+        {
+          "summary": "The length of the encrypted letter to the king reflects the volume of visits and negotiations over the Spanish affair; Germigny expresses hope for the pacification of France's own provinces, and singles out Semsi Pasha (the sultan's uncle) and Uluç Ali, captain-general of the fleet, as devoted allies of France at the Porte.",
+          "fullText": "\"et particullierement se semise bassa oncle de ce sr et Olluc aly cappmegeneral de ses armees de mer lesquel il a pleu a dieume favoriser que de les avoir [?] pour serviteurs tres devotz a vre mate et au bien aud. Royme.\" (26r)",
+          "pages": "26r",
+          "tags": [
+            {
+              "name": "Semsi Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "The necessity of renewing the Capitulations for the traffic of French merchants, and the ceremony in which the Holy Roman Empire's ambassador kissed the sultan's hand with an estimated 3,000-4,000 escus in tribute, from which the pashas each received a share.",
+          "fullText": null,
+          "pages": "26v",
+          "tags": [
+            {
+              "name": "capitulations",
+              "type": "tag"
+            },
+            {
+              "name": "Holy Roman Empire",
+              "type": "tag"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        12
+      ],
+      "title": "Germigny to Catherine de Medici (6 feb 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-02-06",
+      "dateDisplay": "6 February 1580",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "28r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Mariglian's audience at the Porte, with Rabbi Salomon identified as the affair's chief negotiator; the grand vizier invokes the ancient Franco-Ottoman amity and Uluç Ali defends France's reputation against Mariglian's disparagement; also links the outcome of the Ottoman-Persian war to the prospects for the Spanish negotiation.",
+      "notes": [
+        {
+          "summary": "Mariglian's audience at the Porte, with Rabbi Salomon identified as the principal author and negotiator of the Spanish affair; the grand vizier (premier bassa) invokes the ancient and perfect amity between France and the Ottoman empire, and Uluç Ali, captain-general of the fleet, has represented the greatness of the king of France to the sultan and grand vizier, countering ill offices done by Mariglian.",
+          "fullText": "\"n'ayan aultre a puit a leur escripre, sinan que le susdict Cappme Bassa a tellment representé la grandeur du Roy a sa haultesse et au Bassa grand, qu'ilz ont depuis vosdittes mates en singuliers et tresgrande consideration, tres bien advertie et informes de la parfaitte et ancient amitier des roys de France envers les impereurs Ottomans.\" (28r)",
+          "pages": "28r",
+          "tags": [
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Rabbi Salomon",
+              "type": "person"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Ahmet Pasha",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Ottoman strategy links the Spanish-Mariglian negotiation to the war against the Safavids: if Sinan Pasha, en route to the Persian front, secures peace with the Shah, the sultan may then pursue a larger enterprise against Spain with a powerful army.",
+          "fullText": "\"Bien [veulx?] je croire, madame, [saur?] touttesfoys m'arrester a semblables provostiqs, que si (ainsi que Oluch Aly Cappme gneral des mer de ce seigneur, me dist esperer) sinan Bassa allant du [?] au camp contre le Persien, moy [?] l'effect d'une paix de ce socsté la, de laquelle ceulx en dissent le Sophy estre desireaux, que lors ce seigneur, sur le desseing qu'il a de faire quelque entreprinse en [pomsit?], fira entirement ce negoces du Mariglian par l'yssue d'une puissante armee.\" (28r)",
+          "pages": "28r",
+          "tags": [
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Mariglian",
+              "type": "person"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        13,
+        14
+      ],
+      "title": "Germigny to Henri III (11 feb 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-02-11",
+      "dateDisplay": "11 February 1580",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "30r-34r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [
+        "[completely encrypted]",
+        "[not read]"
+      ],
+      "summary": "Largely still encoded; the deciphered portion read so far shows Germigny working to align with the Venetian bailo to break the prospective Habsburg-Ottoman peace.",
+      "notes": [
+        {
+          "summary": "Germigny works to align with the Venetian bailo in order to obviate the danger posed by Spain and undermine the prospective peace; most of the dispatch remains encoded and unread.",
+          "fullText": "\"pour obvier la grand seurté d'espaigne et a la [cousqueur?] de ceste paix.\" (34r)",
+          "pages": "30r-34r",
+          "tags": [
+            {
+              "name": "Bailo of Venice",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "tag"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        15,
+        16
+      ],
+      "title": "Germigny to Henri III (12 feb 1580, Pera) (37a)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-02-12",
+      "dateDisplay": "12 February 1580",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "37r-39r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [
+        "[completely encrypted]",
+        "[not read]"
+      ],
+      "summary": "Largely still encoded; a partial phrase from the deciphered portion indicates the letter concerns advice given by Uluç Ali.",
+      "notes": [
+        {
+          "summary": "Deciphering incomplete; the readable fragment indicates the dispatch concerns advice or counsel from Uluç Ali.",
+          "fullText": "\"suivant ladvis de Olluch Aly\" (39r) [incomplete, cuts off]",
+          "pages": "39r",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        17,
+        18
+      ],
+      "title": "Germigny to Henri III (12 feb 1580, Pera) (41a)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-02-12",
+      "dateDisplay": "12 February 1580",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "41r-43r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [
+        "[completely encrypted]",
+        "[not read]",
+        "[return to this letter]"
+      ],
+      "summary": "A second dispatch of the same date, distinct from entries 15-16; flagged as important but not yet legible.",
+      "notes": [
+        {
+          "summary": "Content difficult to read and largely encoded; flagged as important, pending further work.",
+          "fullText": null,
+          "pages": "41r-43r",
+          "tags": []
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        19
+      ],
+      "title": "Du Docteur Salomon to Henri III (15 feb 1580, Constantinople)",
+      "authors": [
+        "Docteur Salomon"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-02-15",
+      "dateDisplay": "15 February 1580",
+      "fromLocation": "Constantinople",
+      "toLocation": "France",
+      "pages": "45r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Docteur Salomon reports on Jean-Baptiste and negotiations with Venice.",
+      "notes": [
+        {
+          "summary": "Report concerning Jean-Baptiste and ongoing negotiations with Venice.",
+          "fullText": null,
+          "pages": "45r",
+          "tags": [
+            {
+              "name": "Jean-Baptiste",
+              "type": "person"
+            },
+            {
+              "name": "Venice",
+              "type": "location"
+            }
+          ]
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        20,
+        21
+      ],
+      "title": "Germigny to Henri III (27 feb 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-02-27",
+      "dateDisplay": "27 February 1580",
+      "fromLocation": "Pera",
+      "toLocation": "France",
+      "pages": "47r-49r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [
+        "[completely encrypted]",
+        "[not read]"
+      ],
+      "summary": "Not yet deciphered/legible.",
+      "notes": [
+        {
+          "summary": "Content not yet deciphered; difficult to read.",
+          "fullText": null,
+          "pages": "47r-49r",
+          "tags": []
+        }
+      ],
+      "toLocationInferred": true,
+      "fromLocationInferred": false
+    },
+    {
+      "entryNumbers": [
+        22
+      ],
+      "title": "Germigny to Catherine de Medici (27 feb 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-02-27",
+      "dateDisplay": "27 February 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "51r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports on the principal negotiations underway and reaffirms his diligence and fidelity in serving the king and queen mother, thanking Catherine for entrusting him with the Constantinople embassy.",
+      "notes": [
+        {
+          "summary": "Germigny discusses the ongoing 'affaire principal' negotiations and professes his continued diligence and fidelity to the king and queen mother, and his gratitude for being entrusted with the ambassadorial charge at the Porte.",
+          "fullText": "\"je la supplis treshumblement croireque j'ay use de toutte diligence possibles suyvant la devcoir et fidelite alaquelle je suys astraint aulx mate du roy et vostre, comme possible faire de mieulx en mieulx aut leurs bonnes fauveurs et assistances, n'ayant n'y pouvant avoir recour ailleurs qu'a icelles pour les moyens de mon entretenementen ce lieu, Qui faict, madame.\" (51r) \"que puys qu'l a pleu  a vre mate de me commande ceste charge, que je [?] [particulierment?] de vous , et en laquelle jusques j'ay dieu mercy se me ssuyer compoerte au [?] et contentement d'icelles, ell ne permiettre que la reputation et biende vre affaires (lesquelz ont print grand accroissement en ceste porte puis peu de jours)\" (51r)",
+          "pages": "51r",
+          "tags": [
+            {
+              "name": "Constantinople",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        23,
+        24
+      ],
+      "title": "Germigny to Henri III (3 mars 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-03-03",
+      "dateDisplay": "3 March 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "53r-56r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny recounts an audience with the captain pasha the day after his previous letter, in which the pasha reaffirmed his favor toward French service and a standing order to arm up to 300 galleys, and relays court intelligence doubting a Habsburg-Ottoman peace and on Margliani's stalled mission.",
+      "notes": [
+        {
+          "summary": "Germigny's audience with the captain pasha (Uluc Ali) the day after his prior dispatch: the pasha reaffirmed his favorable disposition toward French service, described a standing order to arm up to 300 galleys within the month, and pledged the fleet's aid should Henri III need it.",
+          "fullText": "\"Je trouve [the captaine bassa] tresdispose a vre service, et promist particullierement de faire se response sur la proposition de secours adjoustant que ce sr avoit reitere le commandement dernier jusques a trois cens galleres dpuis deux jours et encores de ce mesmes jour auquel les Captaine Basse avoit promis sur sa teste de ne [manquez/manguez?] dans ung mois et que larmee estant achemine ou il surviendroit occasion que vre majeste en eust besoing elle la trouveroit preste pour la secourir ainsi les feroit aussy les autres armees en apres.\" (55r) \"Je le remercerie au nom dicelle, disant que ceste demonstration vous seroi une certain tesmoignage de lamitie que ce sr. vous porte. Laquelle vous [?] et entretiendriez de tant plus chement par tous bons offiers de vray et entier amy ainsy que vous avez tousjours faict, Je feiz tant qu'il ses largist plus avant, jusques a masseurs que la paix despaigne ne se fera point our quatre grandes Routtes en divers enroitz par la tartare et des begliergeys et ...\" (55r)",
+          "pages": "55r",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Court intelligence on Habsburg-Ottoman peace talks and the stalled status of Margliani's mission: doubts about his authority to conclude terms, and his continued efforts to obtain fuller powers from Madrid.",
+          "fullText": "\"L'on seroit toutesfoys [?] plus meurs deliberation de [?] les persien de ces honnestes offices et demandes pour tant plus sopposer a la grandissement du Roy despaigne qu'ilz recognoisssoient estre prejudiciable a sa haultesse et a ses amy qua sire ce sr entend a telle paix comme il y a tresgrande presumption par ce propos dus bassa le mariglian se trouvera entierement esluz qui nayant sceu avoir son conge et mal traicte comme jay la escript vre majeste par sa dernier audience sest excuse de ce que nayan plus ample pouvoir de son Roy Il ne sest peu ouvrir [56r] davantaige, suppliant le bassa de luy accorder descrire que lon luy envoyast avec pouvoir, Surquoy les bassa ne luy voullant faire response a bouche luy dist qu'il se retirast et que lon verroit surer et luy envoyeroit on faire scavoir lintention de ces Sr aquoy ses ministeres sont a present tresdiligent par alless et venues.\" (55v-56r)",
+          "pages": "55v-56r",
+          "tags": [
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Habsburg-Ottoman peace",
+              "type": "tag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        25,
+        26
+      ],
+      "title": "Germigny to Henri III (17 mars 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-03-17",
+      "dateDisplay": "17 March 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "57r-62r",
+      "significant": true,
+      "status": "partial",
+      "editorialMarkers": [
+        "[encoded parts (1/2 57a-58a)]",
+        "[I don't think this is accurate; re-read this part of letter]"
+      ],
+      "summary": "A significant dispatch: Germigny secures pasha favor via a merchant intercession, extensively recounts English ambassador Harborne's encroachment on French capitulatory privileges at the Porte, relays news of the Ottoman-Safavid war and an expected Persian peace embassy, reports the death of Semsi Pasha and the resulting shift in court patronage, and (via the deciphered continuation) discusses Margliani's proposed ten-year suspension of arms and the captain pasha's Barbary expedition.",
+      "notes": [
+        {
+          "summary": "Germigny further cultivates favor with the pashas by securing the release of two detained Ottoman ships on behalf of local gentlemen, who in turn testify to the sultan of France's high standing.",
+          "fullText": "\"ou ayant remarque les faveurs qu les Bassa m'y fist Ilz se sont de fair plus confirmez en quelle consideration ce seigneur a vre nom auctre. Ce qu'ilz ont dpuis tesmoigne en plusieurs endroits, dont je les ay bien voulu encore esclarier davantaige, estant requir de faire un aultre office en faveur d'aucuns leurs gentilhommes pour la [lience?] de deux leurs naves qui estoient par ordre de ce seigneur arrestee en ce port, laquelle ayant obtenu par moyen du Cappnebassa, il les a charge de reconnoistre tel bien de l'auctorite de vre mate pres la haultesse, et de [m'enrem..?] particulieremnt. Ce qu'ilz ont fair Sire, avant leur partement de ce lieu, disans ne desirer d'arriver tost en leur citte pour avoir plus grand bien.\" (57r)",
+          "pages": "57r-58r",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Extensive account of the English ambassador Harborne's dealings at the Porte: he obtained an autograph letter of favor from Elizabeth I via gifts to Mehmet Sokullu, then used Germigny's own dragoman (lent in good faith to deliver a slave-release letter) to also present a second letter requesting general trading liberty and the promise of an English ambassador at the Porte — which Germigny argues prejudices French authority and precedence, and which he pressed the captain pasha to resist.",
+          "fullText": "\"recomendation en sa favair pour avoir le commerce libre, avec demonstration de desir de paixx pour avoir le privilege du trafficq pour tos ses subgets en ceste porte, qui neanmoins estoine accoustumez en avant et venans  de traffiquant avec toutte seurete soubs vre baniers. (58r-58v) ... promesse pour l'advenir de plus grandz.\" (58v) \"Il n'y auroit aucune chose au prejudice de l'au[thor]ite de vres mate je ne desiroit m'enquerir du [contenu?] en icelle; ce que je luy dis sire, pour 'inviter a le me communiquer ainsi qu'il fist de partie, me disant avoir une seulle lre de lad Royne a ce seigneur, pour la deliverance de certains escalves Anglois, su que je luy repliquay atteendu qu'il negotioir soubs vre banniere qu'il ne seroit mauvais que j'envoyasse vre Drogueman la pre[sen]ter avec luy au bassa pour monstre de tant plus l'amitie de ces deux estats, et assurer son trafficq davantaig. Ou faisant quelque dificulte requirant ung jour pour y mieulx penser. Il me donna soupcon de plu et touttesfois le jour suivant il y consentir, et ainsy j'ordonnay a vred Drogueman d'aller avec luy pr[esen]ter la susd. Lre aet l'accompagner d'office du nom de vre mate Ce qui luy donnea veritablement plus grand [?] estant promptement accorde aux Anglois la delivrance des esclaves quli requiroit. Il est vray sire, que ayans tost presenty d'aucuns qu'il  avoit une autre lre de lad Royne laquelle il pr[ese]nta a part avec ung drogueman latin de ce seigneur, requirant amitie et liberte de traficq g[ene]rallement pour tous ses subjects, soubs espoir qu'elle donnoit d'envoyer de bref ung Ambassadeur en ceste porte.\" (58v) \"Je jugeay telle exemption nouvelle amitie fais au prejudice et diminution de vre autorite en ceste porte. Si bien daillers j'euz advis que ceste Anglois avoir remonstre au Bassa l'imporance de la grandissement du Roy despaigne mesmes ou il s'impatromiroit de Portugal et de terres despendantes des royaume voisens au seigneur aulcun comme du Royaume Dormus [Kingdom of Hormuz] et autres pais. Qui m'a este occasion sire d'aller trouver expres les captaine Bassa, Auquel j'ay remonstre l'arrogance de ce marchant et la peu d'utilite que ced seigneur peult tirer de l'amitie d'une Royne si esloigne de cest estat et lointaine de pais mesme des ennemys de sa haultesse pour la. nuire, oultre ce qu'elle n'a gallers n'y aultres vaisseaulx propres pour qui voyer en ces mers de levant; Le prejudice que ce seroit fa[ire] a l'auctorite de vre banniere d'exempter d'icelle ceulx qui ont tousjours marche jusques icy soubz sa faveur protection; et que d'ailleurs ou l'angleterre auroit a apporter quelque commodite a ceste Empire ou pour marchandise ou pour secours, elle le pourroit tousjours fa[ire] soubz vres banniere, attendu la bonne amitie de vre mate avec les Royaume plus entiere qu'elle n'a oncques este;.\" (58v-59r) \"ou J'ay trouve sire, les captaine bassa de tans plus dispose a m'ouir, qu'il est en extreme collabre contre les Anglois pour estre sien tous les esclaves demands par luy, se taschant de laisser telle proys sans finance, et m'a promis de fa[ire] bon office sur ce que dessus envers led Bassa Premier Visir, Comme je feray aussi a ma premier audience si tost que la courrier sera arrive, esperant sire, avec l'aide de Dieur, que ayant esbransle ung assez plus fou plus rude ennemy, il ne me sera trop malaise d'un reverser ung moindre, ce que neanmoings  je negotiray couvertement le plus qu'il me sera possible attendant led commandements  et instructions de vre mate plus amples  sur cest affaire et\" (59r)",
+          "pages": "58r-59r",
+          "tags": [
+            {
+              "name": "England",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "News of Ottoman military movements against Persia: Mustafa Pasha expected in Constantinople within days, Sinan Pasha to depart shortly as lieutenant-general of the Persian campaign, and expectation of a Persian peace embassy.",
+          "fullText": "\"pour la paix, laquelle a faisant il obtiendra aisement, bien que ces seigneur ne veult monstrere la desirieusx en ne laisse comme dessus de depescher ce Sinan pour plus grad reputation de ses affairs.\" (59r)",
+          "pages": "59r",
+          "tags": [
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Death of Semsi Pasha, uncle of the sultan and a favorable channel of French influence at court, and Germigny's assessment of remaining allies among the sultan's inner circle, notably the elder Hagi Bassa.",
+          "fullText": "\"Le Dimanche vie du present decede d'une pleursesie Semisi Bassa oncle de ca seigneur [59v] l'amitie et service duquel j'avois acuis a vre mate ce qui luy avoir faire plusieurs tres bons scervices pres de sa haultesse  pres le premier bass Cappme de la mer ainsi que vre mate aura veu par touttes les precedentes depesches, dont [?] peult croire avoir perdu ung bon amy et serviteur en ceste porte et lequel est regrete particulierement dus. Cappne  bassa et de tous les chrestiens  [prevots?] que il favorisois en ce qu'il pouvoir. Il ya ung tres vieillard nomme hagi bassa aussi parent  oncle Mussahip ou conseiller de ars seigneur, la faveur duquel je pleui semblablement d'arquierir  a vre mate par moyens ou de cognoistroy quelle sera necessaire pour le bien de ses affaires mesmes pendant s'absence dus sr Cappne bassa avec l'armmee puor avoir les hagi bass s'oreille de sa haultesse plus assuree que le premier vizier, et qui visite et communique il a le jours avec icelle.\" (59r-59v)",
+          "pages": "59r-59v",
+          "tags": [
+            {
+              "name": "Semsi Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Deciphered continuation: Margliani proposed a ten-year suspension of arms, with the Ottomans chiefly wishing to know the intentions of the King of Spain; Germigny had earlier presented a memoir on Spain's growing power.",
+          "fullText": "\"je presentay [ladvertissement?] et memoire a sa haultesse la coppie duquel j'ay envoye a vre mate aux les precedentes despeches elle a [?] que ou [?] apres plus que jamais lagrandsissemetn des Roy dEspaigne luy estre [espignadisabler?].\" (61r)",
+          "pages": "61r",
+          "tags": [
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Habsburg-Ottoman peace",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "The captain pasha's planned expedition to the Barbary coast with 100-150 galliots to put down a janissary rebellion there.",
+          "fullText": null,
+          "pages": "61v-62r",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        27
+      ],
+      "title": "Germigny to Catherine de Medici (17 mars 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-03-17",
+      "dateDisplay": "17 March 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "63r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports to Catherine the seizure of French and English ships in Spain and by Algerian corsairs, securing a promise of redress from the viceroy of Algiers and expecting an Ottoman naval expedition against the corsairs; notes a resulting bread shortage in Constantinople from the arsenal's rapid outfitting of galleys, and an Ottoman edict restricting fine wool garments for Christian and Jewish tributaries.",
+      "notes": [
+        {
+          "summary": "After hearing that some 150 French and English ships were detained in Spain and two French vessels worth 100,000 ecus taken by Algerian corsairs, Germigny raised the matter with the captain pasha and secured a promise of redress via the viceroy of Algiers and expectation of a punitive Ottoman expedition against the corsairs; he also notes the resulting bread shortage in Constantinople from the arsenal's rapid galley-outfitting, storms that sank many ships in the Black Sea, and a new Ottoman edict restricting Christian and Jewish tributaries from wearing fine wool garments.",
+          "fullText": "\"auroient este retenuz en espaigne, et deux navires francois allans de [con?] adieppe de la valleur de Cent mil escus, auroient este prins par les Galleres d'Algers, iceluy en donnay advertissement, ensemble d'autre occurences touchant l'armee d'Espaigne, et le supplis le faire donner ordre et commandement au vice Roy Algere qu'il eust a faire rendre cest deux naves aux les marchans marchandises trouvees, ce qu'il me promist faire\" (63r) \"Ce seigneur a fait ung cedit portant prohibition aux chrestiens carassares ou tributtaires de sa haultesse [?] les juifs de me porter drape de laine fins [?][?] en habits sur grand peine pour lobservation duquel se song faittes promptement rechereche en chez les juis.\" (63r)",
+          "pages": "63r",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "corsairs",
+              "type": "tag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        28
+      ],
+      "title": "Germigny to Henri III (24 mars 1580)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-03-24",
+      "dateDisplay": "24 March 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": true,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "65r-65v",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports a rebellion against the viceroy of Algiers linked to the neighboring Spanish army and to the Persian war, describes Margliani's agreement with the Porte on a ten-year suspension of arms with Spain (explicitly not a peace or truce) beginning the following January, and notes preparations for the captain pasha's Barbary expedition and reinforcements for the Persian front.",
+      "notes": [
+        {
+          "summary": "A rebellion against the viceroy of Algiers, connected to the movements of the neighboring Spanish army and to the wider Ottoman-Persian conflict.",
+          "fullText": null,
+          "pages": "65r",
+          "tags": [
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Margliani reached an agreement with a pasha, in Turkish and Italian, on a suspension of arms with Spain to begin the following January; Germigny stresses to Henri III that this is explicitly a temporary suspension, not a concluded peace or truce.",
+          "fullText": "\"mardy obtenir xxiime du [?]la suspension d'armes\". (65r) \"alant a laudience du bassa prins pour seurte du accord de la main des bassa larz en Turquesque qu'il avoir [p...?] au seigneur, signe l'icelle bassa et en baille reciproquement ung au bassa en Italien signe de sa main. Il n'a touttesfoys son obtenir son conge lequel il regenvoir [desta...?] soubs ceulx de de vous pourter l'advis de lad. Suspension pour se delivrer de la vainte de sa...\" (65r) \"non une conclusion ou traitte de tresve ou paix\" (65r)",
+          "pages": "65r",
+          "tags": [
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Habsburg-Ottoman peace",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "Preparations for the captain pasha's Barbary coast expedition, with 2,000 janissaries to embark by galley, and a further 3,000 janissaries dispatched to the army in Persia.",
+          "fullText": null,
+          "pages": "65v",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        29,
+        30
+      ],
+      "title": "Germigny to Henri III (30 mars 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-03-30",
+      "dateDisplay": "30 March 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "67r-71r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [
+        "[return to this letter]"
+      ],
+      "summary": "Germigny defends his conduct at the funeral of the deceased Venetian bailo, describing his effort to protect the king's precedence over Margliani without disrupting ongoing affairs, and reports continuing negotiating difficulties, Deli Bassa's discontent with Margliani, and unresolved points in the capitulations, with sections still in cipher.",
+      "notes": [
+        {
+          "summary": "Germigny defends his handling of the deceased Venetian bailo's funeral against Henri III's displeasure, explaining his diligence in protecting the king's authority and precedence without harming ongoing affairs; recounts the vice-bailo's distressed private appeals and the sultan's own message recognizing French ministers as foremost at the Porte, on the assurance that Margliani would not attend the ceremony either, and notes the Church of St. Francis des Cordeliers as the customary site of such ceremonies for the resident Christian ambassadors (Venice, Ragusa, and others).",
+          "fullText": "\"Je confesseray avec toutte humilite reverence a vre mate que je ne receus oncques telle affection que sur l'advis en du jour d'hier par lettre du xxvii de Janvier de Paris du mescontentement tresgrand qu'elle a de ce qui est succede aux funerailles du deffent bayle des Venitiens, et de tant plus sire, qu'ayan mis tost mes sens effort, devotion treshumble diligence tresfidelle en cest accidet pour y consultant vre auctorite, et ce pendant ne deteriorer n'y faire prejudice aux affaires qui se passoient passent en cester porte.\" (67r) \"Ce que neanmoings j'ose avec toute humilite espoir de vre honte, mesme s'ill luy plaist m'accorder une [seconch?] grace  de se faire lire touttes les depesches que ont suivi depuis alle du xiii november dernier, ou elle [vous?] par les premier l'imrudence d'Agmar premier vizier, les difficulte de negotier avec luy et diligence desquelles j'ay use par les moyens de deffence Semisi bass et du Cappnegeneral des mer de ce seigneur, de me le reconcilier; et par les suivantes le faire qui est, dieu mercy, [reusy?] d'avoir par moy temporise et [cale?]  la [voyla/bayle?] pour quelque temps\" (67r) \"Qui fait que sil plaist a vre mate [?] juge bon\" (67v)",
+          "pages": "67r-67v",
+          "tags": [
+            {
+              "name": "Bailo of Venice",
+              "type": "person"
+            },
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Semsi Pasha",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Continuing difficulties in negotiations: the folly and imprudence of the negotiating counterpart, Deli Bassa's displeasure with Margliani, and unresolved points concerning the capitulations, with substantial portions of the letter still in cipher.",
+          "fullText": null,
+          "pages": "68r-68v",
+          "tags": [
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        31
+      ],
+      "title": "Germigny to Catherine de Medici (30 mars 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-03-30",
+      "dateDisplay": "30 March 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "72r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [
+        "[return to this letter]"
+      ],
+      "summary": "Not yet reviewed.",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed.",
+          "fullText": null,
+          "pages": "72r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        32,
+        33
+      ],
+      "title": "Germigny to Henri III (16 april 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-04-16",
+      "dateDisplay": "16 April 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "74r-78v",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [
+        "[return to this letter]"
+      ],
+      "summary": "Germigny explains his continued refusal to attend Christian ambassadorial funeral ceremonies alongside Margliani, blocking Margliani's attendance at the Easter ceremonies and securing Ottoman confirmation of French precedence; reports Mustafa Pasha's arrival and the premier vizier's declining favor, Persian peace overtures involving Shirvan and Kars, European news relayed via Ragusa (the Cardinal-King of Portugal's death, the Spanish fleet's return to Cadiz, the English merchant's stalled suit), and further diplomatic and military dispatches from Persia.",
+      "notes": [
+        {
+          "summary": "Germigny reaffirms his refusal to attend the Christian ambassadors' funeral ceremonies for the deceased Venetian bailo, upholds the precedent set by prior French ambassadors, and successfully blocks Margliani from attending the Holy Week and Easter ceremonies by threatening to withdraw all support rather than permit a breach of the king's precedence; the sultan confirms France's first rank among the empire's Christian allies, and Margliani attends only alone and unaccompanied at St. Pierre.",
+          "fullText": "\"je me suis mis en debvoir de faire entendre a vre mate avec toutte humilite respect les occasions qui m'ont meu a n'assister aux obseques du deffunct Bayle des Venitiens, sur la resolution que j'ay tousjours eue et avoys lors particulierement de continuer en la possession ou voz ministres sont pardeca, et de me trouver a l'office en [?] de festes solemnelles et aultres en l'eglise principalle de ce lieu de Pera.\"(74r) \"ainsi que j'ay ja escri a vres mate ayant eu advis que le Sr de Mariglian [proictoi?] de faire praticque avec le Bassa pour s'y trouver. Je le davancay faisant entendre resoluement aux Basa que ou je le luy permetteroit et feroit telle breche a vre auctorite, je ne l'endureroys y employerois touttes mes forces ma vie propre pour faire saige les Mariglian a l'advenir, et oultre ce predroys conge deslors de ce seigneur allegant de scavoir l'Intention de'iceluy  n'estre que vre mate (l'amitie de laquelle luy est si chere recommandable) receust aucun prejudice en ses [?] droitz [precementce?], et protestant qu'ell ne seroi du moings autheur des maulx qui pourroient [suivre?] ung tel desordre et occasion de rupture: dont les bassa Sire se retournant estonne s'esclaricst soubdainement, disant qu'il ne permettroi en facon aucune que les Mariglian se retrouvest a lad. Cerimonie.\" (74r)",
+          "pages": "74r-74v",
+          "tags": [
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Bailo of Venice",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Mustafa Pasha's arrival on 9 April, and the declining favor of the premier vizier (Ahmet), who is unwell and out of the sultan's grace amid many complaints against him; cipher passages continue with Germigny's clandestine conversation with the Aga of the Janissaries at night in the arsenal, discussing Spain's ambitions and dissatisfaction with the premier vizier's unresponsiveness to the king's letters and proposals for aid and confirmation of the capitulations.",
+          "fullText": "\"iceluy jour de viii de ce moys visite les Caapne bassa sou la nuict dans [lessenar?] de ce seigneur, ou par cy faict, [?] debvoit Retrouves les Aga des Jannissaires, comme il feist que [feusmes?] deux [?] ca plus en [?]. Auquel ayan discour longement et [?] jointement de vres amity des desseing d'agrandissement du Roy d'espaigne (orraision du cest nouves suspenssion [davois?]) que peu de satisfaction que j'avois du premier bass pour n'avoir choses peu [?] response aux premiers lettre de vre mate et a la proposition de secour n'y obtenir la confirmation des cappitulation plusiers autres article et instance don't je lavoir requis si bien m'auroit tousjour [promme?] que accorde le tou  de [paracas?] , je luy presentay par arz [78v] sur tous ce dessus pour la [si?] vizier a sa haultesse tres semble la traduction de la lettre que vre mate luy escrit; pour [? Du [?] de feu Mehmet bassa\" (78r-78v)",
+          "pages": "74v-78v",
+          "tags": [
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "Persian letters relayed to several pashas and the sultan report the Shah seeking peace, offering to send an ambassador and to let the sultan retain the conquered province and the fortress of Kars built by Mustafa, confirmed by the captain pasha to Germigny's dragoman.",
+          "fullText": null,
+          "pages": "76v-77r",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "European news relayed to the Porte via Ragusa: the death of the Cardinal-King of Portugal and the return of the Spanish fleet to Cadiz; the English merchant (Harborne) has not obtained, and will not obtain, what he sought at the Porte, save on one matter that concerns Spain rather than himself.",
+          "fullText": null,
+          "pages": "77r",
+          "tags": [
+            {
+              "name": "England",
+              "type": "location"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Bapte Salveti arrived by galliot from Algeria bearing royal letters for Germigny, the sultan, the premier pasha, and the captain of the sea; further reports from the Persian camp state the Shah has 80,000 men in the field and has newly taken three fortresses on the Georgian frontier, accelerating Sinan Pasha's departure preparations.",
+          "fullText": null,
+          "pages": "77r",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        34,
+        35
+      ],
+      "title": "Germigny to Catherine de Medici (16 april 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-04-16",
+      "dateDisplay": "16 April 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "80r-82r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Little of substantive interest recorded; noted as routine correspondence, with no further content added by the deciphered continuation.",
+      "notes": [
+        {
+          "summary": "Little of substantive interest; noted as routine correspondence.",
+          "fullText": null,
+          "pages": "80r-82r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        36
+      ],
+      "title": "Germigny to Henri III (1 may 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-05-01",
+      "dateDisplay": "1 May 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "83r-84r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports the death of Semsi Pasha on 26 April and speculation over his successor, secures the captain pasha's favorable support for the Levant Company du Corail via Uluc Ali, meets the newly named grand vizier, and relays continuing Ottoman-Safavid war news including the siege of Tiflis and an expected peace embassy led by Tocmac.",
+      "notes": [
+        {
+          "summary": "Semsi Pasha died on 26 April; Germigny discusses speculation over his successor, either Mustafa Pasha or the Aga of the Janissaries, and notes he has heard little verbally on the matter from the captain pasha.",
+          "fullText": null,
+          "pages": "83r",
+          "tags": [
+            {
+              "name": "Semsi Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Germigny presents a letter in support of the Levant Company du Corail to Uluc Ali, receiving favorable backing from the captain pasha, and meets with the newly named grand vizier, who shows relatively little jealousy of Portuguese ambitions.",
+          "fullText": null,
+          "pages": "83r-83v",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Continuing Ottoman-Safavid war news: the siege of Tiflis, further reinforcements of janissaries, sipahis, and beglerbeys sent to the front, and word that the captain pasha and Aga of the Janissaries are charged with accepting all peace terms offered by the Persians and turning Ottoman forces against the Georgians; a postscript reports the Shah is sending the elder envoy Tocmac as ambassador to the Porte to sue for peace.",
+          "fullText": "\"La cappne bassa des janissaires Aga fust m'ont assure qu'il a charge d'accepter touttes [?] conditions de paix du persien, et de la conclure et d'employer en ce cas ses forces [?] les georgiens. Lesquels par le secours qu'ilz ont toujours donne au Sophy sont bonne part occasion de la si long durre de ceste guerre.\" (84r) \"est arrive ung chiavous, et aga de Janissaires en vac du camp , avec advis ces seigneurs que le Sophy sest fair entende de recher de deesirer la paix, et veulu envoyer cest effect lun  de ses plus grand nouvee Tocmac pour ambassade a ceste porte lequel est veillar praticq entende aux affairs.\" (84r)",
+          "pages": "84r",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        37,
+        38
+      ],
+      "title": "Germigny to Henri III (17 may 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-05-17",
+      "dateDisplay": "17 May 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "85r-90v",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [
+        "[cypher directly following 'd']",
+        "[stopped here; top of 89b]",
+        "[stopped at 90b]"
+      ],
+      "summary": "Mustafa Pasha is confirmed as grand vizier; Germigny secures a first audience ahead of other ambassadors and invokes the historic Franco-Ottoman alliance to reaffirm French precedence. Relays European news (Harborne's continued advances, the Portuguese succession crisis), Ottoman court patronage and naval movements, and Persian peace overtures; the deciphered continuation records Mustafa's private skepticism of Spain and of Margliani, and Germigny's assessment that the captain pasha now functions as a second channel of French influence at court.",
+      "notes": [
+        {
+          "summary": "Mustafa Pasha is named grand vizier as the most prudent and experienced statesman in the empire; Germigny requests via his dragoman to be received in the first audience ahead of all other Christian ambassadors, is granted it, and uses the occasion to recount the ancient Franco-Ottoman alliance — including a French ambassador's presence at the siege of Van under Suleiman — securing Mustafa's confirmation that France holds the foremost rank among the empire's friends.",
+          "fullText": "\"comme au plus grand, plus prudent et experimente qu'il ait auj[our]d'huy en son empire, lequel adjoustantassez de sa prudence a mesme represente a san haultesse la voye expedient cydessus, juge tresbon et accepte par icell.\" (85r) \"Il m'ottoys un tresheureus audience, don't d'espere que vre mate receurs contentement. Je commentay par luy representer l'ancienne parfaitte amitie d'icelle [?] et seigneur, congneue esprouvee par divers effetz, san par le passe que du temps de vre mate. Ainsi que j'avois faire cy devant aux precedentz bassaz. Ce qu'il me confirme , dist qu'il scavoir tresbien de combien ell'est tresancienne tresprofitable a cest empire, se ressouvienoir ne s'estre oncques par le passe presente occasion pour le bien da sa haultesse ou les roys predecesseurs a vre mate ne sy soient employes. Que mesme du temps de sultan soliman il auroit veu ung vre ambassadeur a la guerre contre la persien a la prinse de Van. Que ce seigneur la congnoissoit tresbien, en faisoit difference tresgrande\" (85v) \"adjoustant que par les [canons?] de cest Empire estoit contenu en quel degre d'auctorite et preeminent lon tenoit les amy d'iceluy et qhe vre mate y avoir auroit tousjour le premier rang.\" (85v)",
+          "pages": "85r-85v",
+          "tags": [
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "European news relayed at the Porte: the English merchant Harborne continues to advance his affair since the death of the late Ahmet, and Germigny, lacking further instructions, has not dared openly obstruct him; Ragusan ambassadors report the Portuguese have elected and crowned the Duke of Braganza as king, resolved to exclude Philip II by arms in hope of French and English aid.",
+          "fullText": "\"Sire l'anglois duquel Jay escri cydevant a vre mate du xvii mars ayant continue depuis se arrivee du temps de diffunt Aymar que au commencenement d cestuy cy a baucoup avanc l'affaire, sans que n'ayant autre instention de vre mate sur ce, j'y ay ose faire obstacle decouvert, qui faire sire, que je suis attendant de tant plus [?] [?] instruction suivant ce que je vou enscrivez du xvii; bien en ay je touche ung not aux Mustafa en l'audience cy dessus\" (87v) \"Sire, les ambassadeurs Ragusois me sont venut visiter le xiiii [88r] de ces mois avec lettre et advis de lerus seigneur du iii sus qui portent, les portuguis avoir eslue et couronne le duc de Braganse pour leur Roy. Resoluz d'en exclure pare armes le Roy d'espaigne, soubs lespoir qu'ilz sont de secours de france det Anglettere ce...\" (87v-88r)",
+          "pages": "87v-88r",
+          "tags": [
+            {
+              "name": "England",
+              "type": "location"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Ottoman court patronage and naval movements: the Aga of the Janissaries is favored more than ever and pledges good service; the captain pasha, denied his preferred voyage, expects orders for the next campaign season with 25-30 galleys to Alexandria and Cairo, bringing back the newly elected pasha of Cairo; the Persian envoy Tocmac awaits Sinan Pasha at the frontier to learn Ottoman intentions before continuing to the Porte, amid haste in preparing sipahis and janissaries.",
+          "fullText": "\"l'aga des janissaires favorise plu qu'oncque de ce seigneur, confirmess toujours en sa premier bonne volonte, tresbon offices pour vre service envers sa haultess, et espere que il buis il fera quelque bon notable [88v] sevice a vre mate. Le susd. Cappne bassa desireux de faire quelque voyage ne luy estant [reusy?] celluy qu'il desiroir le plus, et lequel il [resevue?]  et espere pour l'armee prochaine, a cu  commandement de sa haultesse doipt parir dans la fin de ce mois ave xxv ou xxx galleres pour alexandris et le Caire, or il porera le bass du caire esleu nouvellement, et en rapportera celluy qui y est a present faire vizir de sa pour depuis la deces d'aymar\" (88r-88v)",
+          "pages": "88r-88v",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Deciphered continuation: during his audience with Mustafa, Germigny raised the danger of Spain's expansionism (Portugal, Hormuz) to the Ottoman Empire itself, and criticized Margliani's conduct as insincere, noting Mustafa's own awareness that Margliani had bribed the late Mehmet Pasha with 5,000 ecus and Ahmet with 30,000; Mustafa signaled he wants no part of peace with Spain, and Germigny concludes that the captain pasha now effectively functions as a second, independent channel of French influence at the Porte.",
+          "fullText": "\"je remonstray en apre les dessaigns d'agrandissement, mesme a occupes le royme de Portugal et les pays qui en deppendent en [?], assavois Ormus que aud. Voisme de ce seigneur qu'il ne manqueroit apre s'estant agrandy de telle facon de [?] empire, [?] la ruyne. Le pratiques du ce Jehan du Mariglian, conformes a [?] dessaings, qui monstre par les effect ne voullois bien paix assure ainsi seullement un seslay et que [?] monstre puisse ordonne...\" (89r) \"Il que de paix avec lesroy despaigne Il n'en veu aucunement que la luy...\" (89r-89v) \"si biens sire que vre mate peult apprend avoir ung autre agent en ceste porte en la forme du cappne bassa, lequel [?] a arqme enore en bassa pour [?]\" (90r)",
+          "pages": "89r-90v",
+          "tags": [
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        39
+      ],
+      "title": "Germigny to Catherine de Medici (17 may 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-05-17",
+      "dateDisplay": "17 May 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "91r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "No sub-points have been recorded from this entry yet; content not yet reviewed.",
+      "notes": [
+        {
+          "summary": "Content not yet reviewed; no sub-points recorded in the source notes.",
+          "fullText": null,
+          "pages": "91r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        40
+      ],
+      "title": "Germigny to Henri III (2 juin 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1580-06-02",
+      "dateDisplay": "2 June 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "93r-93v",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Mustafa Pasha orders confirmation of the capitulations, and Germigny searches for the original 1535 capitulation text from M. de la Forest's embassy while noting Mustafa's release of previously detained Christian ships; grain trade for Marseille remains difficult to secure; Margliani obtains his own gift-laden confirmation audience with Mustafa; and Germigny relays miscellaneous court and frontier news.",
+      "notes": [
+        {
+          "summary": "Mustafa Pasha ordered confirmation of the capitulations and responses to the king's letters; Germigny, unable to find the original of an older, more advantageous 1535 capitulation from M. de la Forest's embassy among the embassy's papers, sends a copy of its translation and asks the king to have M. de Beauregard's old papers checked for the original; Mustafa also granted the release of detained Christian ships belonging to Venetian, Ragusan, and other subjects.",
+          "fullText": "\"commande la confirmation de vre capitulation ensembles les reponse de ce seigneur a touttes les lettres de vres mate et en suis attendant de [?] a eue l'expedition ou ayant dieu grance cest heur d'avoir a negotie avec ung bassa prudent j'ay faire instance de faire [?] aulx regnre de ceste porte une ancienne et tresavantageuse capituulation faitte du temps de Monseir de la forest vre ambassadeur en icelle l'an MVcXXXV [1535] dont pour n'avoir esté trouve loriginal en turc parmy les papiers de cest Ambassade, doubtant aussi que ce gens informez du ce tenu en icelle mesmes la Nissangi bassi ou chanecaire [alleguent?] [?] la trouver ainsi qu'ilz ont faire aultresfoys, j'envoye coppie dla traduction ce incluse a ce que si vre mate la juge bonne et utile pour son service.\" (93r)",
+          "pages": "93r",
+          "tags": [
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            },
+            {
+              "name": "capitulations",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "The grain trade for the city of Marseille, twice requested by the king in letters to the sultan, will be very difficult to obtain this year owing to scarcity.",
+          "fullText": null,
+          "pages": "93r",
+          "tags": []
+        },
+        {
+          "summary": "Margliani obtained his own confirmation audience with Mustafa Pasha on the 18th, presenting rock-crystal cups with gold mounts and 10,000 ecus' worth of silk robes to Mustafa's chief servants, and appeared satisfied with the audience.",
+          "fullText": null,
+          "pages": "93r",
+          "tags": [
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Mustafa Pasha",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Miscellaneous court and frontier news: a French subject from Blois, taken from Venetian lands, enslaved and converted to Islam; Sinan Pasha's acceptance of honest peace terms awaited from the Persian ambassador at the frontier; the English merchant's continued favor at the Porte, with Germigny awaiting instructions; the arrival of Sr Bartory; the Aga of the Janissaries's appointment as captain of the Danube; and Wallachia's tribute, arriving the 28th and presented the 25th.",
+          "fullText": null,
+          "pages": "93v",
+          "tags": [
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "England",
+              "type": "location"
+            },
+            {
+              "name": "Wallachia",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        41
+      ],
+      "title": "Germigny to Catherine de Medici (2 juin 1580, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1580-06-02",
+      "dateDisplay": "2 June 1580",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "95r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Court news relayed to Catherine: a round of senior Ottoman office reshuffles (a new Beylerbey of Buda and a new Mufti among others), the birth of a sultan's daughter, and rumors of her elder sister's betrothal to the much-favored Aga of the Janissaries, with the prince's circumcision expected to follow.",
+      "notes": [
+        {
+          "summary": "A round of senior Ottoman office reshuffles including a new Beylerbey of Buda and a new Mufti (via promotion of the Cadilesquier of Greece), the birth of a sultan's daughter two days prior, and rumors that her elder sister will soon be betrothed to the Aga of the Janissaries, who is greatly favored by the sultan; the circumcision of the prince (the sultan's son) is expected to follow.",
+          "fullText": "\"Ayant faire son miralhin ou buydon nomme ali aga Beglerbey de Bude au lieu deu bass Jusus aga son Capigi bassi faire miralhin, son capigilar qucchaiasi ou lieutenant de se gardes detu imbrahor ou escrivir. Le Cevigi bassi ou garde des armes de sa haultesse. Capigilar Quechaiasi et ung de ses cesimgir our gentilhomme suivant cevigi bassi, et oultre pour le deces du mufti ou grand pontive faire mufti le cadilesquier de la grecs, qui est comme grand president de la justice, celuy de la natolie fair Cadilesquier de la grece, celluy d'andrinople de la natolie. Il [?] deux jour auparavant une fille, qui a causse grande allegresse et tient lon que de brief il vaillon son aisnee en marriage a l'aga des Janissaires qui est grandement favorise de sas haultesse. Et fera circonvir le prince son filz.\" (95r)",
+          "pages": "95r",
+          "tags": [
+            {
+              "name": "Buda",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
