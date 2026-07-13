@@ -1,0 +1,404 @@
+[
+  {
+    "entryNumbers": [44],
+    "title": "Charles IX to François de Noailles (July 1573, France)",
+    "authors": ["Charles IX"],
+    "recipients": ["François de Noailles"],
+    "date": "1573-07",
+    "dateDisplay": "July 1573",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "44r-48v",
+    "significant": false,
+    "status": "partial",
+    "editorialMarkers": [],
+    "summary": "Instructions given to Montagnac before departing to join François de Noailles in the Levant. The memorandum discusses Ottoman military plans, the position of the newly elected king of Poland, and French concerns over possible peace negotiations between Spain and the Ottoman Empire.",
+    "notes": [
+      {
+        "summary": "Montagnac and the Bishop of Dax are instructed to ensure that the King of Poland is informed of Ottoman military intentions toward territories of the Church on the Adriatic coast and to seek to dissuade the Sultan from such actions.",
+        "fullText": null,
+        "pages": "46r-46v",
+        "tags": [
+          {
+            "name": "François de Noailles",
+            "type": "person"
+          },
+          {
+            "name": "Henry III",
+            "type": "person"
+          },
+          {
+            "name": "Ottoman Empire",
+            "type": "institution"
+          },
+          {
+            "name": "Adriatic Sea",
+            "type": "location"
+          }
+        ]
+      },
+      {
+        "summary": "French policy opposes a settlement between Spain and the Ottoman Empire. The Bishop of Dax is expected to use diplomatic means to prevent rapprochement and preserve conflict between the two powers.",
+        "fullText": null,
+        "pages": "48r-48v",
+        "tags": [
+          {
+            "name": "Philip II of Spain",
+            "type": "person"
+          },
+          {
+            "name": "Ottoman Empire",
+            "type": "institution"
+          },
+          {
+            "name": "François de Noailles",
+            "type": "person"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "entryNumbers": [51],
+    "title": "Charles IX to Murad III (24 July 1573, France)",
+    "authors": ["Charles IX"],
+    "recipients": ["Murad III"],
+    "date": "1573-07-24",
+    "dateDisplay": "24 July 1573",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "51v",
+    "significant": false,
+    "status": "unread",
+    "editorialMarkers": [],
+    "summary": "Letter from the king to the Grand Seigneur.",
+    "notes": []
+  },
+  {
+    "entryNumbers": [54],
+    "title": "Henry III to Murad III (24 July 1573, Poland)",
+    "authors": ["Henry III"],
+    "recipients": ["Murad III"],
+    "date": "1573-07-24",
+    "dateDisplay": "24 July 1573",
+    "fromLocation": "Poland",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "54r",
+    "significant": false,
+    "status": "converted",
+    "editorialMarkers": [],
+    "summary": "The King of Poland thanks the Sultan for his favorable disposition toward him during the royal election.",
+    "notes": [
+      {
+        "summary": "Expression of gratitude for Ottoman goodwill shown during Henry's election to the Polish throne.",
+        "fullText": null,
+        "pages": "54r",
+        "tags": [
+          {
+            "name": "Henry III",
+            "type": "person"
+          },
+          {
+            "name": "Murad III",
+            "type": "person"
+          },
+          {
+            "name": "Polish Election",
+            "type": "event"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "entryNumbers": [61],
+    "title": "Charles IX to Murad III (10 September 1573, France)",
+    "authors": ["Charles IX"],
+    "recipients": ["Murad III"],
+    "date": "1573-09-10",
+    "dateDisplay": "10 September 1573",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "61v",
+    "significant": false,
+    "status": "unread",
+    "editorialMarkers": [],
+    "summary": "Letter from the king to the Grand Seigneur.",
+    "notes": []
+  },
+  {
+    "entryNumbers": [64],
+    "title": "Charles IX to François de Noailles (14 October 1573, France)",
+    "authors": ["Charles IX"],
+    "recipients": ["François de Noailles"],
+    "date": "1573-10-14",
+    "dateDisplay": "14 October 1573",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "64r-66v",
+    "significant": false,
+    "status": "converted",
+    "editorialMarkers": [],
+    "summary": "The king instructs Noailles to oppose negotiations between Spain and the Ottoman Empire. He emphasizes French interest in maintaining hostilities and argues that the moment is favorable for diminishing Spanish power.",
+    "notes": [
+      {
+        "summary": "Noailles is informed of discussions between Spain and the Ottoman Empire and is directed to disrupt any movement toward peace.",
+        "fullText": null,
+        "pages": "64v",
+        "tags": [
+          {
+            "name": "François de Noailles",
+            "type": "person"
+          },
+          {
+            "name": "Philip II of Spain",
+            "type": "person"
+          },
+          {
+            "name": "Ottoman Empire",
+            "type": "institution"
+          }
+        ]
+      },
+      {
+        "summary": "The king argues that continued war would offer the Sultan an unprecedented opportunity to humble Spanish arrogance and power.",
+        "fullText": null,
+        "pages": "66r-66v",
+        "tags": [
+          {
+            "name": "Philip II of Spain",
+            "type": "person"
+          },
+          {
+            "name": "Murad III",
+            "type": "person"
+          },
+          {
+            "name": "Ottoman Empire",
+            "type": "institution"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "entryNumbers": [70],
+    "title": "Charles IX to Murad III (14 October 1573, France)",
+    "authors": ["Charles IX"],
+    "recipients": ["Murad III"],
+    "date": "1573-10-14",
+    "dateDisplay": "14 October 1573",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "70r",
+    "significant": false,
+    "status": "unread",
+    "editorialMarkers": [],
+    "summary": "Letter from the king to the Grand Seigneur.",
+    "notes": []
+  },
+  {
+    "entryNumbers": [71],
+    "title": "Charles IX to Grand Vizier (14 October 1573, France)",
+    "authors": ["Charles IX"],
+    "recipients": ["Grand Vizier"],
+    "date": "1573-10-14",
+    "dateDisplay": "14 October 1573",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "71v",
+    "significant": false,
+    "status": "unread",
+    "editorialMarkers": [],
+    "summary": "Letter from the king to the Grand Vizier.",
+    "notes": []
+  },
+  {
+    "entryNumbers": [133],
+    "title": "Charles IX to François de Noailles (18 April 1574, France)",
+    "authors": ["Charles IX"],
+    "recipients": ["François de Noailles"],
+    "date": "1574-04-18",
+    "dateDisplay": "18 April 1574",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "133v",
+    "significant": false,
+    "status": "unread",
+    "editorialMarkers": [],
+    "summary": "Letter from the king to François de Noailles.",
+    "notes": []
+  },
+  {
+    "entryNumbers": [141],
+    "title": "François de Noailles to Charles IX (17 July 1574, Constantinople)",
+    "authors": ["François de Noailles"],
+    "recipients": ["Charles IX"],
+    "date": "1574-07-17",
+    "dateDisplay": "17 July 1574",
+    "fromLocation": "Constantinople",
+    "fromLocationInferred": true,
+    "toLocation": "France",
+    "toLocationInferred": true,
+    "pages": "141r",
+    "significant": false,
+    "status": "unread",
+    "editorialMarkers": [],
+    "summary": "Letter from Noailles to the king.",
+    "notes": []
+  },
+  {
+    "entryNumbers": [156],
+    "title": "Instructions to Monsieur de Lisle (30 January 1574, France)",
+    "authors": ["Charles IX"],
+    "recipients": ["Monsieur de Lisle"],
+    "date": "1574-01-30",
+    "dateDisplay": "30 January 1574",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "156r",
+    "significant": false,
+    "status": "unread",
+    "editorialMarkers": [],
+    "summary": "Instructions for Monsieur de Lisle regarding his embassy in the Levant.",
+    "notes": []
+  },
+  {
+    "entryNumbers": [179],
+    "title": "Catherine de Medici to Murad III (1 June 1574, France)",
+    "authors": ["Catherine de Medici"],
+    "recipients": ["Murad III"],
+    "date": "1574-06-01",
+    "dateDisplay": "1 June 1574",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "179r",
+    "significant": false,
+    "status": "converted",
+    "editorialMarkers": [],
+    "summary": "The queen regent informs the Sultan of the death of Charles IX and requests the continuation of the longstanding friendship between France and the Ottoman Empire.",
+    "notes": [
+      {
+        "summary": "Formal notification of Charles IX's death and reaffirmation of Franco-Ottoman relations.",
+        "fullText": null,
+        "pages": "179r",
+        "tags": [
+          {
+            "name": "Catherine de Medici",
+            "type": "person"
+          },
+          {
+            "name": "Charles IX",
+            "type": "person"
+          },
+          {
+            "name": "Murad III",
+            "type": "person"
+          },
+          {
+            "name": "Franco-Ottoman Alliance",
+            "type": "institution"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "entryNumbers": [182],
+    "title": "Catherine de Medici to Gilles de Noailles (7 June 1574, France)",
+    "authors": ["Catherine de Medici"],
+    "recipients": ["Gilles de Noailles"],
+    "date": "1574-06-07",
+    "dateDisplay": "7 June 1574",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "France",
+    "toLocationInferred": true,
+    "pages": "182v",
+    "significant": false,
+    "status": "unread",
+    "editorialMarkers": [],
+    "summary": "Letter from the queen regent to Gilles de Noailles.",
+    "notes": []
+  },
+  {
+    "entryNumbers": [188],
+    "title": "Henri III to François de Noailles (28 September 1574, France)",
+    "authors": ["Henri III"],
+    "recipients": ["François de Noailles"],
+    "date": "1574-09-28",
+    "dateDisplay": "28 September 1574",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "188v",
+    "significant": false,
+    "status": "unread",
+    "editorialMarkers": [],
+    "summary": "Letter from Henri III to François de Noailles.",
+    "notes": []
+  },
+  {
+    "entryNumbers": [193],
+    "title": "Henri III to Ambassador de Lisle (27 April 1575, France)",
+    "authors": ["Henri III"],
+    "recipients": ["Ambassador de Lisle"],
+    "date": "1575-04-27",
+    "dateDisplay": "27 April 1575",
+    "fromLocation": "France",
+    "fromLocationInferred": true,
+    "toLocation": "Ottoman Empire",
+    "toLocationInferred": true,
+    "pages": "193v-194v",
+    "significant": false,
+    "status": "converted",
+    "editorialMarkers": [],
+    "summary": "Henri III explains the dispatch of letters to the Sultan and a leading Ottoman official upon the Sultan's accession. He rejects suggestions that gifts are required to secure access, insisting that the French Crown acknowledges no superior but God and that French friendship should not be conditioned upon presents.",
+    "notes": [
+      {
+        "summary": "Henri III defends the dignity and independence of the French Crown in response to Ottoman expectations concerning diplomatic gifts.",
+        "fullText": "\"Je vous envoye deux lettres l'une au grand seigneur et l'autre a luy pour me conjouir de l'advenement dudit seigneur a son empire... cette couronne ne se recongnoist d'autre que de Dieu, et est telle que je ne sçache prince qui ne face cas de son amitié.\" (194-194v)",
+        "pages": "194r-194v",
+        "tags": [
+          {
+            "name": "Henri III",
+            "type": "person"
+          },
+          {
+            "name": "Murad III",
+            "type": "person"
+          },
+          {
+            "name": "gift diplomacy",
+            "type": "tag"
+          },
+          {
+            "name": "French monarchy",
+            "type": "institution"
+          }
+        ]
+      }
+    ]
+  }
+]

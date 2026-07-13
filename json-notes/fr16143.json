@@ -2390,6 +2390,969 @@
           ]
         }
       ]
+    },
+    {
+      "entryNumbers": [
+        62
+      ],
+      "title": "Germigny to Henri III (19 aoust 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-08-19",
+      "dateDisplay": "19 aoust 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "136r-136v",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Germigny assesses Osman Pasha's uncertain standing at the Porte compared to Sinan Pasha, reports the Shah's renewed claim to Shirvan dimming hopes of a Persian peace, and notes Tsiaoua Pasha's rise to second vizier, suggesting the king write to him via Aly Aga; naval preparations continue pending the outcome of the Persian peace and the timing of the prince's circumcision, and Germigny asks for instructions on posture toward Florence, Spain, and the England negotiation.",
+      "notes": [
+        {
+          "summary": "Osman Pasha appears less assured of the Porte's affairs than Sinan Pasha had represented, as the Shah has revived his claim to Shirvan and threatens to resume hostilities; Tsiaoua Pasha has been elevated to second vizier, and Germigny suggests the king respond to his letter via Aly Aga to cultivate him as a channel of influence.",
+          "fullText": "\"Le Sophy ayant de nouveau remis sus le differend de la province de Sirvan, laquelles il pretend luy demeurs, et se laissant entendre de remettre tost en compaign ses forces ou l'on ne la luy accorder. Ce qui a de beaucoup diminué l'espoir de paix que ce Seigneur avoit conceu sur la relation dud. Sinan, de façon qu'il demeure fois peu staisfait d'iceluy.\" (136r) \" a establi Tsiaoua bassa au degré de second Vizir de sa porte, \" (136r) \"que si vre majesté trouve bon de respondre a la lettre du Tsiaoua par Aly Aga, il ne sera hors de propos il pourroit estre q'uelle le trouvoi au premier degré; Quoyque si, il sera toujours tresutile a voz affaires, ayan , comme il a accez oultre a sa haultesse. L'on continus a pendant avec grande diligence les preparatifs d'armement par mer pour l'année prochaine, jusques a desx cens galleres avec ordre d'en fait fabrique au mesmes, et a cest effect l'on en a vendu rompu de vieulles pour faire place aulx autre en a sa Arsenal. Il tien l'on que les a\" (136r)",
+          "pages": "136r",
+          "tags": [
+            {
+              "name": "Osman Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Tsiaoua Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Aly Aga",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "If the Persian peace succeeds, Germigny expects the sultan may hold his land forces until after the prince's circumcision before turning them on Hungary; he reaffirms his instructions to align with France's friends and enemies and reports Florentine-Spanish intelligence, asking for further instruction on the England negotiation.",
+          "fullText": "\"et ou la susd. Paix viendroit a heureuse yssuecomme il se promet desire du moings cuiron le temps de lad. Circoncision, Il y a grand doubte qu'il n'employa ses forces de terre sur la hongrie. (136v) \"A Quoy l'entermiendray et [mopeseray?] suivant les instruction que j'ay aultre fois a porté par deca des feus ons de tresheureause maneier noz pere et frere, A ce que ou ilz cheminent soulz vre banniere, ou ilz se declarent amys des amys, et ennemis des ennemys de ce seigner? Reportant ainsi a ses gens les fortes intellignes du florenins avec l'espagnol, et l'interest tresgrand qu'ilz y auroient si ceste nation ne negotier soulz vre [accete?]. S'il on il plais a vre majesté m'envoyer autre instruction voullans expere que pour le regard de la negotiation d'Angleterre.\" (136v, encoded)",
+          "pages": "136v",
+          "tags": [
+            {
+              "name": "Hungary",
+              "type": "location"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "England",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        63
+      ],
+      "title": "Germigny to Henri III (2 sept 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-09-02",
+      "dateDisplay": "2 sept 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "138r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "The Grand Seigneur is displeased with Sinan Pasha over the handling of the Persian negotiations, and no firm basis for the peace can yet be established given conflicting reports; naval preparations for next year continue, and an encoded passage reports Germigny's dealings with Sinan Pasha over the Florentine negotiation and Spain's close intelligence with Florence.",
+      "notes": [
+        {
+          "summary": "The sultan's dissatisfaction with Sinan Pasha over uncertain and possibly falsified reports on the state of the Persian peace, continuing naval preparations, and Germigny's audience with Sinan Pasha regarding the Florentine negotiation and its ties to Spain.",
+          "fullText": "\"G.S. very upset with Sinan Pasha due to negotiations with Perse.\" (138r) \"Sire, il me se peult asscoire fondement certain touchant l'aucunement de lad. Paix. Jusquace a pres l'affect, pour l'incertitude des advis qui s'est tousjours [vouffica?] de ces endroictz la, desquelz mesmes a Seigneur est entre en doubtre pour luy avoir esté la [?] souvent desguisé par ses ministres.\" (138r) \"le preparatifs d'armée pour l'année suivant continu et est peu advis que le Capt. Pasha et attendant le commandement de [art?] Seigneur aulx votres en Barbarie et pour faire conduire seurement l'ambassadeur de fez a son retour, ayan [acca?] vins envoyé quatre galliottes pardeca qui sont encore a navarin a cause des [?]. Il non ce <encoded> J'ay traité aux Sinan Bassa touchant la negotiation du florentin, et luy ay represente ce qui m'a semble estre pour se [servir?] a vre majesté. Duquel j'ay en fot donne audience, il les mes de fait plus qu'il es fort capable de la trop estroite intelligent qu'icelluy a avec l'espagnol. Duquel il est pue amy, et desireux de guerre de ce coste la et veulx esporer seure que est affaire ne prendre trait.</encoded>",
+          "pages": "138r",
+          "tags": [
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        64
+      ],
+      "title": "Germigny to Henri III (30 sept 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-09-30",
+      "dateDisplay": "30 sept 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "140r-140v",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Germigny discusses the ongoing Persian conflict and Ottoman rearmament in case the peace fails, an encoded passage on the Porte's suspicion of a general league against it prompted by rumors of Philip II's travel to Italy for his daughters' marriages, an approach by Portuguese Jewish merchants seeking Ottoman backing for Hormuz trade in exchange for Egyptian trading access, and closes asking the king's guidance, including on the peace of Gascony, Normandy, and Brittany.",
+      "notes": [
+        {
+          "summary": "Discussion of the Persian conflict and Ottoman army restocking against a possible breakdown of the peace; an encoded passage reports the Porte's growing suspicion of a general league against it, prompted by rumors that Philip II of Spain would travel to Italy to arrange his daughters' marriages while the Empress remained regent in Spain.",
+          "fullText": "\"Ce qui me fais encore souscoir a entre aulx ouvertures don't J'ay sceu a vre mate par la precedente depesche, Aquoy neanmoings que les [?] [?] et non <encoded> Sur lees discours quilz me foit par fois des affaires de donent duquel ilz ne font ignorans. Si bien dailleurs ce seigneur semble tresdisposé a ne laisser passer aucune occasion de s'opposer a lagrandissement de celluy quil a monster redoubter par la conclusion de tresve ou tendent les preparatifs darement pour larmee prochaine qui continuent, oultre larmee qui se retrouve pardela. Et ce que vre mate aura plus particullierement entendu de l'intention de sa haultess suivant ce qu'elle desiroit par les coreance DAly Aga ambassadeur, et il sera icelle de de tant plus [induite?] si l'advis venu par deca ces jours passe se trouve veritable que le roy Despagne se eulle transporter en Italye pour traiter les mariage de ses filles avec l'empereur, et ung aultre prince, il y aut a ces fins mande l'imperatrice (a ce que[aucuns/aurent?] tiement) pour demeurer regent en espagne, Cequi les mectrent en plus grand soupcon et jalousi que lon vouleust brasser leffect d'ne ligue generalle contre eulx.\"</encoded> (140r)",
+          "pages": "140r",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Aly Aga",
+              "type": "person"
+            },
+            {
+              "name": "Habsburg-Ottoman peace",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "Portuguese Jewish merchants approached the sultan offering to write to the governors of Hormuz and the East Indies dependencies of Portugal to submit to Ottoman rather than Spanish obedience, in exchange for trading rights at Egyptian ports; Germigny reports this to alert the king to Ottoman awareness of Spain's expanding power and its efforts to counter it through negotiation as well as arms. He closes asking for the king's guidance on these matters and on the peace of Gascony, Normandy, and Brittany.",
+          "fullText": "\"ce seigneur, luy remonstrant estre de son service qu'il luy plus faire escrire a aulx la Indes orientales du Royaume d'Ormuz, isles puis de [?] dépendants du Royaume du Portugal\" (140v) \"a venir traffiquer aulx portes [?} de sa haultesse en Aegypte.\" (140v) \"Je n'ay voulu manquer a en donner advis a vre mate tant pour luy faire davantaige [conoistre?] comme un gens [prevoyant?] redoubtans lagrandissement susd. Et les trespermitieux effect qu'il peult causer semblent se mestre en debvoir d'y pouveoir [?] on seullement par divers desseigns. Et forces et armees mais aussi par toutes autres voyes de negotiation.\" (140v)",
+          "pages": "140v",
+          "tags": [
+            {
+              "name": "Portugal",
+              "type": "location"
+            },
+            {
+              "name": "Hormuz",
+              "type": "location"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        65
+      ],
+      "title": "Du Sr de Germigny a la Reyne (30 sept 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1581-09-30",
+      "dateDisplay": "30 sept 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "142r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Germigny reports preparations of the hippodrome for the sultan's son's circumcision, and forwards in cipher the substance of Aly Aga's mission and the sultan's intent to oppose the aggrandizement of the power he most fears.",
+      "notes": [
+        {
+          "summary": "The hippodrome is being prepared for the circumcision festivities of the sultan's son, and Germigny relays, in cipher, the sultan's intentions as conveyed via Aly Aga's embassy regarding opposition to Spain's growing power.",
+          "fullText": "\"de lintnetion de ce seigneur par la despesche et creances de Aly Aga Ambassadeur et de ce que sa haultesse desire faire pour s'opposera lagrenadissement de ceulluy qu'il redoubte trop plus; Don't attendroist les effects.\" (142r)",
+          "pages": "142r",
+          "tags": [
+            {
+              "name": "Aly Aga",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        66
+      ],
+      "title": "Du Sr de Germigny au Roy (14 oct 1581, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1581-10-14",
+      "dateDisplay": "14 oct 1581",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "144r-145v",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Germigny reports the Persian peace negotiations remain uncertain and naval preparations continue regardless, an encoded passage on unrest in Tunis and Algiers, Spanish practices suspected in Barbary, and the captain pasha's uncertain wintering orders, followed by a long encoded account of the sultan's promise to support the Duc d'Alençon in Flanders and Dom António's cause in England against Spain, with details of galley construction and the possibility the sultan himself may campaign after the circumcision.",
+      "notes": [
+        {
+          "summary": "The Persian peace negotiations permit no certainty, and the Ottomans continue preparing their armies and fleet regardless of the outcome; unrest in Tunis and Algiers and suspected Spanish practices in Barbary lead to uncertainty over whether the captain pasha will winter there or return.",
+          "fullText": "\"continuent les preparatifs d'armement par mer pour larmee prochaine. Et en ce que sur ladvis que je leur [?] donne & [costere/restere?] [pour?] les affaires de barbarie sembeloient [renement?] nequerir le [sergio?] plus grand du Cappme de la mer avec son armee, lequel pour mesme moyen [accesteroit?] et traversseroit le cour des desseings de lennemy commung, ils les despecherent nouveau ordre et commandement, que selon les occurances & le besoing des affaires dud. Ponent il [hiernast/hivernast?] par dela, ou bien retournast en deca ilz semblent [aprit?] encores plus de [?] et resoluz de son sejour.\" (144r) \"Des troubles & seditions tant aux Tunix que Algers, mesmes en la [pure?] dud. Cappne de la Mer, diversses prinse de galliottes par les gallaires de Malte & despagne, & autres particullaritez que je ne discourray a vre majte, voullant croire qulle en soit trop mieulx avertie, ce qui les a mis en quelque doibte que l'espagnol n'ayt des pratiques en la Barbarye\" (144r)",
+          "pages": "144r",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Tunis",
+              "type": "location"
+            },
+            {
+              "name": "Algiers",
+              "type": "location"
+            },
+            {
+              "name": "Malta",
+              "type": "location"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "A long encoded account: reports of unrest reaching the Porte via the Ragusans, Dom António's arrival in England, and the interests of the Duc d'Alençon in Flanders lead the sultan to pledge his forces in support of both against Spain, with Germigny relaying that if the sultan does not aid, France may be forced to recall her brother; galley construction continues (up to 150 new galleys), and the sultan may campaign in person after his son's circumcision, while the captain pasha's wintering plans remain undecided.",
+          "fullText": "\"Il n'est que ma dit Cyaffer Aga son lieutenant en cest arcenal, Auguel ce seigneur a demand s'il avoit moyen de ce [f..?] lequel Cyafer m'a dit le Capne bassa luy avoir escript de ne luy faire aucuns preparatif pardeca. Et qui'l n'estoir lors en propos de sy a seminer Il y plustost dhiverner en ces quarters la pour ses difficultez quil y avoit trouver & peu dassurance qux habitans du pays destre contenuz en l'obeyssance de ce [144v] seigneur Sinan par le presseur d'une armee jusques apres y avoir establi & asseure les affaires avec meilleur ordre [que?] est sire ce que [jay] peu recueillir jusques icy de lintention de ces gens, sans y avoir employe [und?] nom lesquelz neanmoings semblent dailleurs [desayses?] d'avoir entendu car ce dernier ordre des ragusois & avec l'arrivee de don Antonio en Angleterre et lespor des secour quil se promect de [une?] royaume, & la sentiment de Monseigneur frere de vre mate en flandres estimans que ce sera [aultrement?] [affoiblissent/estoiblissent?] et retardement edes dessaings de celluy quil redoibtent, Ainsi que Sinan bassa m'a dit, & de supplier vre mate de la part de sa haultesse [qu'il?] luy plaise tenir la main a monseigner son frere, & aud. Don Antonio, Auquel j'ay responu, que ou ce seigneur ne s'y ayderoit de sa part, Il seroit a crandre que vre mate ne commandast a mond. Seigneur de se retirer, comme elle a ja faut y devant . N'ayant a a redoubter autrement le [?] ennemy, lequel aura tousjours [tresaiber?] d'entretenir, et conserver l'amitye qu'il a avec icelle, et dont il vous requiest justement de jou a aultre [145r] et m'a sur ce asseuré que sa haultesse emplorera ses forces, Comme elle a sa [commane?] par larmee que se retrouve par dela & espereauer beaucoup plus grand deux ou trois cens voiles pour larmee prochaine. Estant mesme entré ces jours passe en ced. [alreval?] quinze gallaires neufues de celles qui sont commandes estre fabriques jusques au nombre de cent cinqte, et qui se fabriquent, continuellement endures endroit de cest empire, [Agblay?] toutesfois il ne semble se porvoir asseoir entrer fondement [pons?] l'effect d'une entreprinse d'importance, si la susd. Paix avec le Persien ne vient a effet daultant qu'il commendra assembler de tres grandes forces de ce coste la, et ce seigneur peult estre sera, (ainsi qu'aurans desouvrent) pour y aller en personne a pris la circoncision du prince son filz, Bien que dailleurs, ou le cappne Bassa hivernera pardela Il y preparera suffisante [matier?] pour ouvrir la porte a une deffiance trop plus grande de son maistre avec cest ennemy, et peult estre la guerre, qu'il juge ne luy debvoir apporter que grandeur, lequelle se trouvera tousjours aussi [tresdeustreux] au servire de vre mate pour le commandement que aly aga luy porte par escript & de bouche d'entendre & satisfer a tout ce que luy commandera, [slui?] que vre mate aura peu veour par la despens dud. Aly Aga.\" (144v-145v)",
+          "pages": "144v-145v",
+          "tags": [
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Don Antonio",
+              "type": "person"
+            },
+            {
+              "name": "Duc d'Alençon",
+              "type": "person"
+            },
+            {
+              "name": "England",
+              "type": "location"
+            },
+            {
+              "name": "Ragusa",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Aly Aga",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        67
+      ],
+      "title": "Germigny au Roy (1 avril 1582, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1582-04-01",
+      "dateDisplay": "1 avril 1582",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "146r-146v",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "The Persian ambassador arrived 26 March, received with the captain pasha, Sipahis and Chiaoux; an encoded passage reports the first vizier tasked with writing to Indies inhabitants regarding continued obedience to Spain, which the Porte doubts; Aly Aga carries the king's letters, not yet translated.",
+      "notes": [
+        {
+          "summary": "Arrival of the Persian ambassador on 26 March, received by the captain pasha and Ottoman officials; an encoded passage reports the first vizier's charge to write to inhabitants of the Indies regarding their continued obedience to Spain, which the Porte suspects is wavering; Aly Aga carries the king's untranslated letters.",
+          "fullText": "\"le premier vizier le charges de la part de cest seigneur de faire l'office par lettre a lendroit des habitans des Indes au ces qu'ilz ne se suffert a son arrivant pardela encores soubmis a lobeissance du Roy d'espaigne dont Il semble qu'il fait entre en quelque doubte.\" (146v) \"Le sr Aly Aga, lequel a porté les lettre de vre mate, non encore traduittes, de pertement le Cesimgir dont de l'effect [?] de la charge, d'advertiray vre mate par le premier ordre aydant dieu.\" (146v)",
+          "pages": "146r-146v",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Aly Aga",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        68
+      ],
+      "title": "Germigny au Roy (14 avril 1582, Pera)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1582-04-14",
+      "dateDisplay": "14 avril 1582",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "148r-149v",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "The sultan thanks the king for his reciprocal offices and pledges continued mutual amity; the Persian ambassador kissed the sultan's hand with great presents, though hopes for peace with Persia are dim as timar and pay holders are ordered to prepare to march, possibly as far as Aleppo.",
+      "notes": [
+        {
+          "summary": "The sultan reciprocates the king's offices of friendship and pledges to continue working to maintain and grow the amity between the two states; the Persian ambassador's audience was marked by great gifts, but the peace prospects with Persia remain poor as troops are readied to march, possibly to Aleppo.",
+          "fullText": "\"sa haultesse; Au nom de laquelles Il remercis les office qu'il vous a pleu recriproquement luy faire des forces de vre Royme. Adjoustant que sas haultesse ne manquera jamai de la mutuelle [?] amité en vre endroit; et que de sa y a il continuea pres icelle tous bons offices pour l'entretenir et accroistre au bien et service des deux estatz.\" (148r) \"Pour le regard e l'amb. Du Persien, il baisa la main a ce Seigneur sabmedy [?] avec grans presents\" (148v) \"Il semble qu'il n'y ais jusques apres aucun espoir de paix. Mesmes ayant ces seigneurs puys dix jours fair commandemnt, que tous aulx qui ont Timar ou Solde[?] de luy ayant a se tenir prests pour le premier oul[?] qui les sera donné, se laissant enrevu vous. Alle en Personne en son armee, du moings jusques en Alep;\" (148v)",
+          "pages": "148r-148v",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Aleppo",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Continuing difficulties in the peace negotiations with Persia.",
+          "fullText": null,
+          "pages": "149r-149v",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        69
+      ],
+      "title": "Germigny au Roy (14 avril 1582, Pera) (150a)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1582-04-14",
+      "dateDisplay": "14 avril 1582",
+      "fromLocation": "Pera",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "150r-151r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "A second dispatch of the same date, sent under cover: Germigny reports on secret memoranda and letters carried by Assan Aga Cesimgir, their translation by Martin de Bourgogne, daily negotiations with Persia, and, in cipher, the impossibility of Ottoman rearmament if war with Persia continues, Ottoman fear of Spain's aggrandizement, and instructions sent to the beglerbey of Basra and neighboring governors near the Indies regarding the Portuguese overtures, plus plans to send a Barbary fleet in case of continued war with Persia.",
+      "notes": [
+        {
+          "summary": "Germigny reports under separate cover on secret dispatches and memoranda carried by Assan Aga Cesimgir on behalf of the vizier, and their translation into French, entrusted to the most reliable dragoman, Martin de Bourgogne.",
+          "fullText": "\"Sire, Il m'a semble de faire cestecy apres a vre mate par voys cote et soubz aux couverture, sur le subject de depesches memoires porez par Assan Aga Cesimgir, <encoded> de la part du roy [?] [?] a ce seigneur et [?] son premier vizir pour vous dire que les ayant celluy sieur assan [?] ledit bassa me faist requirir [?] l'aller trouver ou [?] n'avoir discource se faict [?] monstre de le vouloir embrasser il me prys demandre icelles lettre pour en faire faire les traductions etans avecq ledict assan. Et telles dragomans que ja jugeroys le plus fidelle disans ne le vouloir lier en aultr mamesmes pour y avoir lettre de vre mate et aultre chose importante </encoded>\" (150r) \"et depuis le traductions [icelles?] faictes en [prce?] par martid de bourgongne [?] [truehement?] auquel particullierement a estre commande ledict affaire ain que ledict sierus assan a faict entendre. Ilz [les] portarint ensemblement dudict bassa il y a trois [jours?]. Qui promest les presentir. Et faire arz [a?] ce seigneur de tout [?] constans aux [me..?] led. Assan.\"",
+          "pages": "150r",
+          "tags": [
+            {
+              "name": "Aly Aga",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Daily negotiations with Persia continue without a clear result; an encoded passage reports the impossibility of continued Ottoman rearmament if the Persian war persists, Ottoman fear above all of Spain's aggrandizement, instructions to the beglerbey of Basra and neighboring governors near the Indies to counter Portuguese overtures, and plans, in case of continued war with Persia, to still dispatch forty or fifty galleys from this port to Barbary alongside archipelago and Algerian galleys.",
+          "fullText": "\"il cause dequo je ne peux encore dire aultre chose a vre mate issue de ces affez oultre la bonne volonte que ledict basa y monstre apportir sinon quil semble en dependre bonne part de la conclusion de paix ou guerre avecq le Persien.\" (150v) \"Il es vray que bons larmement par [mtr?] qui en cas de continuation de guerre avecq ledict Persien semble de tout impossible. Il semble y avoir beaucoup [d'appartrice?]. Au surplus du [monpire/mondire?], de tant que ces gense monstresnt aprehendir plus qu'oncques laggrandissement de l'espagnol. Et comme le bassa mavoyt je assure avoir chargé le beglerbey de balsara de faire office, et traicter avecq les gouverneur d'ormuez et aultres lieux voisins des Indes suivant a que j'en ay escript par le dernier depesche et don't il ma despuis envoye coppye des subject des lettres commandre audict beglerbey de lequelleun traduction sera cy [?] chiffré en langue Ytalienne. Il me dict de plus a ma dernier audience qu'oultre ci que aucuns juifz portugais [de prit?] subgetz de ce seigneur en accroyent aussy a ce precedent par commandement de sa haultess escript aus dits gouverneurs des le moys de novembre dernier. Il commandiroyt [derechif?] mesme office au beglierbey, de lassaaultre gouverneurs voising ausictz bys que doibt bientost partir pour s'y acheminir, et que mesmes qu'encas de guerre contre icelluy persien ne laissira du depeschir cest armee en barbarye quarante [151r] ou cinqte gallaires de ce port qui avec aultre de [l'archiptage?] et celles d'algers viendront au nomb. De cent ou enviorn pour tous jours ternir lennemy occuppé et en doubte sur lespoir de [sans?lans?] plus. Ce que le Capne Bassa ma aussy confirmé. Sans touttefois estre informé de laffaires cydessus: et quese pourra veriffyes avecq plus de certitude apres le partement des gallaires qui doibvent partir. Pour si secour de Mircapy sur la mer noire don't du tout attendant la respons le resolution de ca [argu..?] pour en tenir vre mate adverty [?] [?] [?]\" (150v-151r)",
+          "pages": "150v-151r",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Basra",
+              "type": "location"
+            },
+            {
+              "name": "Hormuz",
+              "type": "location"
+            },
+            {
+              "name": "Portugal",
+              "type": "location"
+            },
+            {
+              "name": "Algiers",
+              "type": "location"
+            },
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        70
+      ],
+      "title": "Germigny a la Reyne (14 avril 1582, Constantinople)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1582-04-14",
+      "dateDisplay": "14 avril 1582",
+      "fromLocation": "Constantinople",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "152r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Negotiations continue with the ambassador of the Shah of Persia; the sultan offers all he can for the sake of the old amity and good understanding between the two states.",
+      "notes": [
+        {
+          "summary": "Ongoing negotiations with the Persian ambassador, and the sultan's offer of goodwill for the sake of the longstanding amity and mutual understanding between the Ottoman and French crowns.",
+          "fullText": "\"bien de l'ancienne amitié et bonne intelligence des deux estats.\" (152r)",
+          "pages": "152r",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        71
+      ],
+      "title": "Germigny au Roy (16 sept 1582, Constantinople)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1582-09-16",
+      "dateDisplay": "16 sept 1582",
+      "fromLocation": "Constantinople",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "154r-155r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Germigny acknowledges the king's letters of 18 June, 5 and 13 July, and 20 March, and reports pursuing confirmation of the capitulations for the urgent need of the king's merchants, with added articles asserting the king's precedence over other Christian princes and extending French protection over Christian nations besides Venice, including the English and Ragusans; he relays what Aly Aga and Mustafa Aga will report on the Persian peace and the year's Barbary armament aimed at Spain, notes continuing naval preparations despite an uncertain peace and Sinan Pasha's fall from grace, and mentions the pursuit of a trade treaty for Queen Elizabeth's subjects.",
+      "notes": [
+        {
+          "summary": "Confirmation of the capitulations pursued for the urgent needs of the king's merchants trading in the Levant, with new articles asserting the king's precedence over other Christian princes by public act and extending his protection and banner over all Christian nations except Venice, including the English and Ragusans, alongside the ancient rights of French consuls.",
+          "fullText": "\"Ce qui m'a fait prendre party de poursuivre la confiration des mode[?] pour l'extreme besoing qu'en avoient les marchans voz subjets trafficuans en Levant.\" (154r) \"J'ay fair accroistre d'aucuns articles y infors concernans grandement iceluy, tant pour la presence de vre mate sur tous autre Roys par acte publicq, qu pour l'estendu de vre protection et banniere sur touttes les nations Chrestienes, horsmis le Venetienne; mesmes sur les Angloys, Ragusois et autre y specifiez et non mentionnez ce anciennes droitcs de voz consulz.\" (154r)",
+          "pages": "154r",
+          "tags": [
+            {
+              "name": "capitulations",
+              "type": "tag"
+            },
+            {
+              "name": "England",
+              "type": "location"
+            },
+            {
+              "name": "Ragusa",
+              "type": "location"
+            },
+            {
+              "name": "Venice",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Aly Aga and Mustafa Aga, the sultan's ambassador, carry dispatches allowing the king to understand more clearly the Porte's intent regarding peace with Persia and the year's Barbary armament, both directed chiefly at opposing Spain's aggrandizement, with which the Porte was recently obliged to make its last truce; the Marigliani negotiation is also mentioned as a point of reference at Rome.",
+          "fullText": "\"Autres paticularitez quelle avoir peu remarquer par le [cof..?] des trois ensemblement, don't [J'osu?] esperer/espoire que vre mate sera demeuré tressatisfaitte, et lesquelles Aly Aga Mustafa Aga et Ambassadeur de ce Seigneur vous a porté ensemble les depsches et [creances?] de sa haultesse. Par lesquelles vre mate avois peu plus clairement comprendre l'intention de ces seigneur au fair de la paix en Perse, et desir qu'il a d'icelle. Comme aussi [sus?] l'occasion de l'armee envoyé ceste année en Barbarie en desseings d'armement pour l'annee prochaine. Tendantz principallement pour s'opposer a l'aggrandissement de a luy avec lequel Il a esté [comme?] necessité de faire le dernier tresve, a lequelle veritablement il ne peult que [ase?] acheminement [d'anne/d'armee?] en esté sans donner quelque attainte, <encoded> ou du moings qu'il na'yt tenu les forced de ce Roy occupees, et diverties, lequel partant ne s'en sera peu [prevalle?] a l'entier establissemennt de ses affaires, comme les effect le tesmoignent, et le mariglian mesme s'en est laisse entendre a Rome, …[discussing presents making someon {Spain?} \"faire baisemain…\"]\" (154r)",
+          "pages": "154r",
+          "tags": [
+            {
+              "name": "Aly Aga",
+              "type": "person"
+            },
+            {
+              "name": "Mustafa Aga",
+              "type": "person"
+            },
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            },
+            {
+              "name": "Mariglian",
+              "type": "person"
+            },
+            {
+              "name": "Habsburg-Ottoman peace",
+              "type": "tag"
+            }
+          ]
+        },
+        {
+          "summary": "Naval armament preparations for next year continue, raising suspicion among the ministers of princes at the Porte that peace with Spain is imminent whenever the sultan wishes it; but the peace negotiations appear less settled than before and are now quite uncertain, and Sinan Pasha has since fallen from the sultan's favor. A separate treaty is also being pursued on behalf of Queen Elizabeth of England for the free trade of her subjects.",
+          "fullText": "\"Et si bien l'on continues les preparatifs d'armee pour l'annee prochaine (ce qui fait ouvrir les yeulx a tous les ministres des princes en ceste porte, et leur fair croire que ce [bref/vre?] se promet la paix avec son ennemy touttes les fois qu'il la voudre). Touttesfois les affaires de lad. Paix ne semblent estre a present si bien disposez qu'ilz ont esté cy-devant ainsi plustost tres incertains, suivant les dernier advis cy apres, et Sinan Bassa d'ailleurs [deschu?] de la grace de ce Seigneur\" (154r) \"et pour le regard du traitté qui se poursuivoir pardeca au nom de la Royne d'Angleterre pour la libre trafficq de ses subjets.\" (155r)",
+          "pages": "154r-155r",
+          "tags": [
+            {
+              "name": "Sinan Pasha",
+              "type": "person"
+            },
+            {
+              "name": "Habsburg-Ottoman peace",
+              "type": "tag"
+            },
+            {
+              "name": "England",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        72
+      ],
+      "title": "Germigny a la Reyne (16 sept 1582, Constantinople)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1582-09-16",
+      "dateDisplay": "16 sept 1582",
+      "fromLocation": "Constantinople",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "156r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Germigny explains that frequent changes of pashas and their rivalries have limited what he could accomplish, and pleads that Aly Aga be permitted to travel to France to communicate, on the sultan's behalf, the Porte's intent to oppose Spain's aggrandizement and other matters, warning that a refusal risks arousing Ottoman suspicion and undermining future negotiations.",
+      "notes": [
+        {
+          "summary": "Germigny attributes the limits of what he could accomplish to the frequency of changes among the pashas and their mutual rivalries; he asks the queen to consider allowing Aly Aga to travel to France, as he is charged with communicating the sultan's intent to oppose Spain's aggrandizement and other confidential matters, warning that refusal risks arousing Ottoman suspicion of France.",
+          "fullText": "\"J'ay fait cydevant le plus exertement[?] q'il m'a esté possible, de tant qu les difficultéz la affect de ce seigneur, changementz des Bassaz si frequntz et les contrairietez et oppositions de volontez entre'eulx ne l'ont peu permettes.\" (156r) \"On pour la regard dud. Aly Aga, il supplieray treshumblement vre mate de mettre en consideration combien il importe q'il passe jusques en france, estant charg'e a ce qu'il me dit de communiquer avec le Roy de la part de sa haultesse pour entendre son intention plus a plain ce <encoded>sur le desseing de s'opposer a l'agrandisessement de celluy que sad. Haultesse a tousjours recogneis pour ennemy </encoded> comme aussi de faire entendre a sa mate plusieurs au creances saura subjet, ce que ne luy estant accordé. Il y a dangier que aulx en mentions pour au regard en quelque soubcon, et adjoustant en apres assez moings de fo[?] a ce qui se pourrois traitter avec eulx pardeca.\" (156r)",
+          "pages": "156r",
+          "tags": [
+            {
+              "name": "Aly Aga",
+              "type": "person"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        73,
+        74
+      ],
+      "title": "Memoire de l'Ambassadeur de France presenté a la Porte touchant la negotiation de la paix ou de la trefve entre sa Hautesse et l'Espagne",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Murad III"
+      ],
+      "date": null,
+      "dateDisplay": null,
+      "fromLocation": "Pera",
+      "fromLocationInferred": true,
+      "toLocation": "Constantinople",
+      "toLocationInferred": true,
+      "pages": "158r-163r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [
+        "[return to this letter]"
+      ],
+      "summary": "A memoire the French ambassador presented at the Porte concerning the negotiation of a peace or truce between the sultan and Spain: initially noted as completely encoded, a deciphered copy (in Italian) survives in part. It argues that, out of the ancient amity between the two crowns, France regards the sultan's fortunes as its own, and that the ambassador has no order from his king to obstruct the peace in any way prejudicial to the capitulations or French precedence, but offers friendly warnings on the matter, organized into three or four principal points; the transcription stops mid-document.",
+      "notes": [
+        {
+          "summary": "The ambassador states that out of the ancient amity between the crowns, the king judges the sultan's good and ill fortune as his own, and affirms he has no order from his king to obstruct the sultan's peace with Spain in any way that would prejudice the capitulations or the standing of the French banner, but wishes to offer friendly warnings, organized into three or four principal points; the deciphered text breaks off before enumerating them.",
+          "fullText": "\"che per lamicitia che sua maesta ha sempre ha[?] con questo imperiod lo giudica il bene et il male di quelo come suo et che in vero l'antica amicitia di quelli duoi Imperatori ha sempre provato effetti tali che uno de loro havendo haveto qualehe distratia et disturbo esuoi affari laltro ne ha similmete patito in un certo modo rimettendo pero al supremo prudentissimo giudicio et parere di sua altezza dopo puesti avertimenti visti et benissimo considerati de giudicar se lei havera de far detta pace o no et protestandoli il sopradetoo Imbasciatore ch'egli non ha ordine dal Re suo sigre d'impedir detta pace in missari modo per che non pregiudichi a la capitulationi et ragioni de la sua banierea, ma bene dar avertimenti da amico a sua altezza I lquali sono et si risoluono in tre o quatro parti principali cio e\" (161r) [stopped here]",
+          "pages": "158r-163r",
+          "tags": [
+            {
+              "name": "Habsburg-Ottoman peace",
+              "type": "tag"
+            },
+            {
+              "name": "capitulations",
+              "type": "tag"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        75
+      ],
+      "title": "Germigny au Roy (9 march 1583, Constantinople)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1583-03-09",
+      "dateDisplay": "9 march 1583",
+      "fromLocation": "Constantinople",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "164r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [],
+      "summary": "The first half of this deciphered letter is very difficult to read; its content has not yet been transcribed.",
+      "notes": [
+        {
+          "summary": "Content of the first half of the letter not yet legible or transcribed due to the difficulty of the deciphered handwriting.",
+          "fullText": null,
+          "pages": "164r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        76
+      ],
+      "title": "Germigny au Roy (22 mars 1583, Constantinople)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1583-03-22",
+      "dateDisplay": "22 mars 1583",
+      "fromLocation": "Constantinople",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "168r-169r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports the enormous expense (2 million in gold) of Ottoman preparations for the Persian war, along with issues concerning Russia and the Muscovites; the captain pasha is sending galleys to carry Ibrahim Pasha to Cairo and munitions toward the Black Sea, and the re-establishment of the Prince of Wallachia in his country should please the king.",
+      "notes": [
+        {
+          "summary": "The enormous expense of the Persian war preparations (2 million in gold), and issues concerning Russia and the Muscovites.",
+          "fullText": null,
+          "pages": "168r-168v",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            },
+            {
+              "name": "Russia",
+              "type": "location"
+            }
+          ]
+        },
+        {
+          "summary": "Galleys in the arsenal are being sent to carry Ibrahim Pasha to Cairo and to move munitions of war toward the Black Sea; the re-establishment of the Prince of Wallachia in his country should please the king.",
+          "fullText": "\"Bien estimant il la voix de la aremement du voyage du Capne de la mer en Barbarie, suivant [?] ay fair y la derneir depesche a vre mate; Inordre q'il ayent destiné [?] de Galleres qui se trouverent en oulx en est Arsenal, pour porter Ibrahim bassa au Caire, et autre des munitions de guerre du costé de la mer noire,\" (169r)",
+          "pages": "169r",
+          "tags": [
+            {
+              "name": "Uluç Ali",
+              "type": "person"
+            },
+            {
+              "name": "Ibrahim",
+              "type": "person"
+            },
+            {
+              "name": "Wallachia",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        77
+      ],
+      "title": "Germigny a la Reyne (22 mars 1583, Constantinople)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Catherine de Medici"
+      ],
+      "date": "1583-03-22",
+      "dateDisplay": "22 mars 1583",
+      "fromLocation": "Constantinople",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "170r",
+      "significant": false,
+      "status": "converted",
+      "editorialMarkers": [],
+      "summary": "Germigny reports confirmation of the Crimean Tartar khan's goodwill, offering to assist the sultan's forces against Persia.",
+      "notes": [
+        {
+          "summary": "The Tartar khan confirms his goodwill and offers to assist the sultan's forces against Persia.",
+          "fullText": "\"confirmez de la bonne voulonté du tartarchan par ses [portegez?] offres de les assister de ses forces contre le Persien.\" (170r)",
+          "pages": "170r",
+          "tags": [
+            {
+              "name": "Safavid Persia",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        78
+      ],
+      "title": "Roy au Sr de Germigny (14 May 1583)",
+      "authors": [
+        "Henri III"
+      ],
+      "recipients": [
+        "Jacques de Germigny"
+      ],
+      "date": "1583-05-14",
+      "dateDisplay": "14 May 1583",
+      "fromLocation": "France",
+      "fromLocationInferred": true,
+      "toLocation": "Pera",
+      "toLocationInferred": true,
+      "pages": "172r",
+      "significant": false,
+      "status": "unread",
+      "editorialMarkers": [
+        "[return to this letter]"
+      ],
+      "summary": "A letter from Henri III to Germigny; difficult to read, not yet transcribed.",
+      "notes": [
+        {
+          "summary": "Content not yet transcribed due to the difficulty of reading the handwriting.",
+          "fullText": null,
+          "pages": "172r",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        79
+      ],
+      "title": "Deciphered letter to Germigny (30 sept 1583)",
+      "authors": [
+        "Henri III"
+      ],
+      "recipients": [
+        "Jacques de Germigny"
+      ],
+      "date": "1583-09-30",
+      "dateDisplay": "30 sept 1583",
+      "fromLocation": "France",
+      "fromLocationInferred": true,
+      "toLocation": "Pera",
+      "toLocationInferred": true,
+      "pages": null,
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "A deciphered letter to Germigny touching on financial matters and munitions of war sent to the Indies; no folio citation recorded and the full content not yet transcribed.",
+      "notes": [
+        {
+          "summary": "Discussion of financial matters, and of munitions of war sent to the Indies.",
+          "fullText": null,
+          "pages": null,
+          "tags": [
+            {
+              "name": "Indies",
+              "type": "location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryNumbers": [
+        80,
+        81
+      ],
+      "title": "Germigny au Roy (15 november 1583, Constantinople)",
+      "authors": [
+        "Jacques de Germigny"
+      ],
+      "recipients": [
+        "Henri III"
+      ],
+      "date": "1583-11-15",
+      "dateDisplay": "15 november 1583",
+      "fromLocation": "Constantinople",
+      "fromLocationInferred": false,
+      "toLocation": "France",
+      "toLocationInferred": true,
+      "pages": "176r-189r",
+      "significant": false,
+      "status": "partial",
+      "editorialMarkers": [],
+      "summary": "Originally recorded as entirely encoded (176r-181v); the deciphered continuation (182r-189r) reports a large batch of royal letters received via Venice (24 June, 7 July, 23 July, 7 August), mostly concerning Mariglian's negotiations at the Porte, Germigny's efforts to undermine the England-Porte negotiation, and his warnings to the pashas that the king of Spain continues to grow in power.",
+      "notes": [
+        {
+          "summary": "A large batch of royal letters arrived via Venice, dated 24 June, 7 July, 23 July, and 7 August, mostly concerning Mariglian's negotiations at the Porte.",
+          "fullText": null,
+          "pages": "182r",
+          "tags": [
+            {
+              "name": "Venice",
+              "type": "location"
+            },
+            {
+              "name": "Mariglian",
+              "type": "person"
+            }
+          ]
+        },
+        {
+          "summary": "Germigny's attempts to break off the negotiations between England and the Porte, and his warnings to the pashas that the king of Spain continues to grow in power.",
+          "fullText": null,
+          "pages": "182v",
+          "tags": [
+            {
+              "name": "England",
+              "type": "location"
+            },
+            {
+              "name": "Spain",
+              "type": "location"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
